@@ -16,6 +16,6 @@ Acompanhe as datas e locais das defesas públicas de TCC I e II do curso de Ciê
 
 Esse semestre, as defesas acontecerão conforme definidas no cronograma abaixo. Importante: algumas datas ainda não foram marcadas e serão disponibilizadas no decorrer dos próximos dias.
 
-Cronograma --> [link](https://tccs.uffs.edu.br/agenda-defesas/1)
+Cronograma --> <a href="https://tccs.uffs.edu.br/agenda-defesas/1" target="_blank" rel="noopener noreferrer">link</a>
 
 Fique por dentro da programação e participe!
