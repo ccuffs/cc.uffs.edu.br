@@ -13,7 +13,7 @@ image:
 ---
 ----------------------------
 
-Vítor Araújo, estudante de Ciência da Computação e ex-estagiário da TI do campus Chapecó, faleceu em 16/08/1996, às vésperas de completar 30 anos. Alegre e de alto astral, mesmo tímido, deixou saudade em amigos e colegas. Morava em Chapecó e foi sepultado em Xanxerê.
+Vítor Araújo, estudante de Ciência da Computação e ex-estagiário da TI do campus Chapecó, faleceu em 16/08/2026, às vésperas de completar 30 anos. Alegre e de alto astral, mesmo tímido, deixou saudade em amigos e colegas. Morava em Chapecó e foi sepultado em Xanxerê.
 
 A UFFS expressa condolências aos familiares e aos amigos enlutados.
 
