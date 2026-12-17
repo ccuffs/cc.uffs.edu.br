@@ -29,6 +29,7 @@
   bio: ""
   bio_academic: "Possui graduação em Engenharia Elétrica pela Universidade Federal de Santa Maria (1998), graduação em Programa Especial de Formação Pedagógica pela Universidade do Sul de Santa Catarina (2005) e mestrado em Engenharia Elétrica pela Universidade Federal de Santa Maria (2001). Atualmente é professor assistente da Universidade Federal da Fronteira Sul (UFFS)"
   avatar: avatars/padilha.png
+  github: adrianosanick
   inactive: true
 
 - id: asebben
@@ -40,9 +41,10 @@
   bio: "Bacharel em Sistemas de Informação, especialista e mestre em Ciência da Computação. Ministra disciplinas nas áreas de programação e introdução à informática. Atua no grupo de estudos CCGirls e no projeto GRINTEX."
   bio_academic: "Possui graduação em Sistemas de Informação (FACIPAL - 2002), especialização em Ciência da Computação (UFSC - 2005) com Habilitação em Magistério Superior (UNOESC - SMO - 2005) e mestrado em Ciência da Computação (UFSC - 2007). Tem experiência na área de Ciência da Computação, atuando principalmente nos seguintes temas: introdução à informática, programação, sistemas de informação e desenvolvimento web. Atualmente é professora Adjunta da Universidade Federal da Fronteira Sul, em Chapecó-SC."
   avatar: avatars/asebben.png
+  github: asebben
 
 - id: andrei.braga
-  name:  Andrei de A. S. Braga
+  name: Andrei de Almeida Sampaio Braga
   title: Dr.
   email: andrei.braga@uffs.edu.br
   position: professor
@@ -50,6 +52,7 @@
   bio: "Bacharel em Ciência da Computação (Universidade Federal do Ceará, 2007), mestre em Ciência da Computação (Universidade Estadual de Campinas, 2011) e doutor em Ciência da Computação (Universidade Estadual de Campinas, 2019). Professor adjunto do curso de Ciência da Computação da Universidade Federal da Fronteira Sul. Tem experiência na área de Ciência da Computação, com ênfase em Otimização Combinatória, atuando principalmente nos seguintes temas: programação linear inteira, análise de algoritmos e teoria dos grafos."
   bio_academic: "Possui graduação em Ciência da Computação pela Universidade Federal do Ceará (2007), mestrado em Ciência da Computação pela Universidade Estadual de Campinas (2011) e doutorado em Ciência da Computação pela Universidade Estadual de Campinas (2019). Atuou como analista de software no Instituto de Pesquisas Eldorado (Campinas, 2015 - 2016). Atualmente é professor adjunto do curso de Ciência da Computação da Universidade Federal da Fronteira Sul. Tem experiência na área de Ciência da Computação, com ênfase em Otimização Combinatória, atuando principalmente nos seguintes temas: programação linear inteira, análise de algoritmos e teoria dos grafos."
   avatar: avatars/andrei.braga.png
+  github: tbrg
 
 - id: braulio
   name: Braulio Adriano de Mello
@@ -108,6 +111,7 @@
   #bio: "Doutora em Ciência da Computação pelo IME-USP (com sanduíche) nos EUAs, na área de Engenharia de Software e Métodos Ágeis. Fez Mestrado em Ciência da Computação na UFPE/Recife-PE e Graduação em Ciência da Computação na URI/Erechim - RS.  Ganhou o prêmio mundial da IBM em 2013 (IBM Fellowship 2013), por seu projeto de doutorado. Foi Chair do maior evento do Brasil em pesquisa na área de Metodologias Ágeis: Workshop Brasileiro de Métodos Ágeis (WBMA - 2018). Palestrou nas maiores conferências de Agilidade do Brasil como: Agile Brasil e Agile Trends (várias edições). Atua como consultora há mais de 10 anos na área de Métodos Ágeis, performance de times (KPIs) e Engenharia de Software. Alguns dos seus clientes mais recentes foram PagSeguro e Nubank A professora Graziela atua na área de Engenharia de Software, Engenharia de Software Inteligente, Métodos Ágeis, Indicadores de Performance de Times, Gestão de Projetos, Empreendedorismo, Inovação, Ecossistema e Indústria 4.0.  É membro, e esteve na coordenação da rede dos Núcleos de Inovação de Santa Catarina, faz parte da Incubadora de Negócios do Curso de Administração da UFFS, faz parte do Movimento Desbravalley, UFFS Empreende, mentora do CocreationLab, e desenvolve e lidera  projetos sociais pelo Grupo Mulheres do Brasil. Está sempre aberta a novas áreas, projetos e descobertas. Se você tem um projeto em que acredita, entre em contato comigo."
   #bio_academic: "Professora da Universidade Federal Fronteira Sul, Campus Chapecó/SC departamento de Ciência da Computação. Recentemente foi convidada a participar de um Seminário na Alemanha com alguns dos principais cientistas da área, para discutir durante 5 dias o futuro da ciência em dívida técnica (Maiores detalhes em: http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=16162). Recebeu o prêmio IBM Ph.D.Fellowship, prêmio mundial concedido pela IBM, no Brasil apenas dois alunos foram contemplados, esse prêmio é conhecido pelo alto nível dos competidores e grande concorrência. Doutora em ciências, na área de Engenharia de Software, Dívida Técnica e Metodologias Ágeis, pela Universidade de São Paulo - IME/USP (2012-2018). Mestre em Ciência da Computação, na área de Engenharia de Software, pela Universidade Federal de Pernambuco, Brasil, . (2009 - 2011). Graduada em Ciências da Computação, pela Universidade Regional Integrada do Alto Uruguai e das Missões (URI) - Campus de Erechim/Rio Grande do Sul (2004-2008). - Trabalhou como Coordenadora do Projeto Mobiestro A.P.I.: A.P.I. de Controle Touschscreen e por Acelerômetro de Celulares para Conteúdo Interativo (CNPQ 555595/2010-2) e Gerente de Projetos na empresa I2Mobile Solutions. Possui experiência em Agile Methodology (Foco em SCRUM), Certificada Scrum Product Owner e Scrum Master , também tem conhecimento em Rational Unified Process/Unified Modeling Language (RUP/UML), em Microsoft Project, em BI, com Oracle OWB e a ferramenta Pentaho e em modelagem de processos com a técnica ATDD. Trabalhou como pesquisadora em um projeto Samsung/UFPE, em um estudo de caso exploratório na busca por decisões que podem ou não levar a Débito/Técnico. Trabalhou pela empresa Soccol Barbieri e Cia Ltda, na área de análise e desenvolvimento de sistemas, utilizando tecnologias Oracle. Treinamentos e suporte para os sistemas utilizados pela empresa. Modelagem de software com UML e desenvolvimento de um projeto de Business Intelligence com tecnologias Oracle e a tecnologia Open Source Pentaho (2006 - 2009). Atuo como Coordenadora de TI, onde dentre as melhorias implementadas, estão, implantação da metodologia ágil Scrum e controle de alteração de arquivos, definição dos requisitos e projeto de implantação de um ERP, e um Servidor Web. Trabalhou como pesquisadora da Universidade Regional Integrada do Alto Uruguai e das Missões na cidade de Erechim, RS, no Projeto RPGEDU (FINEP 1925/2004-0), onde atuou como Bolsista CNPq, exercendo atividades voltadas para a área de banco de dados e desenvolvimento web (2005 - 2006)"
   avatar: avatars/graziela.tonin.jpg
+  github: gttonin
   inactive: true
 
 - id: guilherme.dalbianco
@@ -153,6 +157,7 @@
   bio: "Professor Titular (Full Professor), possui graduação em Ciência da Computação pela Universidade Federal do Rio Grande do Sul (UFRGS, 1995), mestrado em Ciência da Computação pela Universidade Federal do Rio Grande do Sul (UFRGS, 1997) e doutorado (PhD) em Computer Science pela University of California at Santa Cruz (UCSC, 2005). Foi bolsista de Produtividade em Pesquisa (PQ) do CNPq de 2009 a 2018. De 2006 a 2011 esteve associado à Universidade Federal de Campina Grande (UFCG) onde atuou no Departamento de Sistemas e Computação (DSC). De 1997 a 2000 atuou como docente na Universidade de Cruz Alta (UNICRUZ). Tem experiência na área de Ciência da Computação, atuando principalmente em Redes de Computadores e Internet das Coisas."
   bio_academic: "Professor Titular (Full Professor), possui graduação em Ciência da Computação pela Universidade Federal do Rio Grande do Sul (UFRGS, 1995), mestrado em Ciência da Computação pela Universidade Federal do Rio Grande do Sul (UFRGS, 1997) e doutorado (PhD) em Computer Science pela University of California at Santa Cruz (UCSC, 2005). Foi bolsista de Produtividade em Pesquisa (PQ) do CNPq de 2009 a 2018. De 2006 a 2011 esteve associado à Universidade Federal de Campina Grande (UFCG) onde atuou no Departamento de Sistemas e Computação (DSC). De 1997 a 2000 atuou como docente na Universidade de Cruz Alta (UNICRUZ). Tem experiência na área de Ciência da Computação, atuando principalmente em Redes de Computadores e Internet das Coisas."
   avatar: avatars/marco.spohn.jpg
+  github: marcospohn
   web: https://sites.google.com/site/marcospohn/home
 
 - id: raquel.pegoraro
@@ -165,6 +170,7 @@
   bio_academic: "Possui graduação em Ciência da Computação pela UPF - Universidade de Passo Fundo , mestrado em Ciências da Computação pela UFSC - Universidade Federal de Santa Catarina (2002) e doutorado em Engenharia da Produção pela UFRGS - Universidade Federal do Rio Grande do Sul. Professora e pesquisadora na UFFS (Universidade Federal da Fronteira Sul) nas áreas de Engenharia de Software, Planejamento e Gestão de Projetos, com ênfase em projetos de software ágeis. Coordenadora do núcleo de Empreendedorismo e Inovação do curso de Computação. Membro do Empreende UFFS e AGIITEC (Agência de Internacionalização e Inovação Tecnológica). Áreas de pesquisa de interesse: Engenharia de Software; Gestão de Projetos; Métodos ágeis; Empreendedorismo e Inovação; Startups."
   linkedin: https://www.linkedin.com/in/raquel-pegoraro-5297367b/
   avatar: avatars/raquel.pegoraro.jpg
+  github: raquelpegoraro
 
 - id: felipegrando
   name: Felipe Grando
@@ -175,6 +181,7 @@
   bio: "Possui graduação em Ciência da Computação pela Universidade Comunitária da Região de Chapecó - Unochapecó (2013), mestrado em Computação pela Universidade Federal do Rio Grande do Sul - UFRGS (2015) e doutorado em Computação pela Universidade Federal do Rio Grande do Sul - UFRGS (2018)."
   bio_academic: "Possui graduação em Ciência da Computação pela Universidade Comunitária da Região de Chapecó - Unochapecó (2013), mestrado em Computação pela Universidade Federal do Rio Grande do Sul - UFRGS (2015) e doutorado em Computação pela Universidade Federal do Rio Grande do Sul - UFRGS (2018). É professor do magistério superior na Universidade Federal da Fronteira Sul - UFFS no campus de Chapecó - SC desde 2021. Tem experiência no desenvolvimento, análise e implantação de sistemas Web assim como em pesquisas dentro da área de Inteligência Artificial."
   avatar: avatars/felipegrando.jpg
+  github: grandofelipe
 
 - id: samuel.feitosa
   name: Samuel da Silva Feitosa
@@ -246,6 +253,38 @@
   bio_academic: "Doutor em Ciência da Computação pelo Programa de Pós-graduação em Informática ((PPGInf) da Universidade Federal do Paraná (UFPR), Curitiba, Brasil, orientado por Prof. Dr. Renato Carmo e Prof. Dr. André Guedes. Áreas de atuação: Algoritmos, Grafos, Complexidade Computacional, Teoria da Computação, Matemática Discreta, Combinatória."
   avatar: avatars/zatesko.jpg
   inactive: true
-  
+
+- id: alisson.puska
+  name: Alisson Andrey Puska
+  title: Dr.
+  email: alisson.puska@uffs.edu.br
+  position: professor
+  lattes: http://lattes.cnpq.br/4735296338162276
+  bio: "Doutor em Ciência da Computação pela UFPR, com pesquisa em desinformação digital e interação humano-computador. Mestre em segurança de redes sem fio pela UFPR e bacharel em Informática pela UEPG. Atua em interação humano-computador e nos aspectos humanos da segurança computacional."
+  bio_academic: "Possui graduação em Informática pela Universidade Estadual de Ponta Grossa (UEPG), mestrado em segurança de redes sem fio pela Universidade Federal do Paraná (UFPR, 2015) e doutorado em Ciência da Computação pela UFPR (2023), com a tese Dismiss: uma abordagem para análise sociotécnica da desinformação digital. Atualmente é professor do curso de Ciência da Computação da Universidade Federal da Fronteira Sul. Tem experiência nas áreas de interação humano-computador e segurança computacional, com ênfase nos aspectos humanos da segurança e na desinformação digital."
+  avatar: avatars/alisson.puska.png
+
+- id: fabricio.herpich
+  name: Fabrício Herpich
+  title: Dr.
+  email: fabricio.herpich@uffs.edu.br
+  position: professor
+  lattes: http://lattes.cnpq.br/7830251697546483
+  bio: "Doutor em Informática na Educação pela UFRGS e mestre em Ciência da Computação pela UFSM. Graduado em Sistemas para Internet pela UFSM. Atua em informática na educação, realidade aumentada e virtual, e desenvolvimento de aplicações."
+  bio_academic: "Possui graduação em Tecnologia em Sistemas para Internet pela Universidade Federal de Santa Maria (UFSM, 2013), mestrado em Ciência da Computação pela UFSM (2015) e doutorado em Informática na Educação pela Universidade Federal do Rio Grande do Sul (UFRGS, 2019), com a tese Recursos Educacionais em Realidade Aumentada para o Desenvolvimento da Habilidade de Visualização Espacial em Física. Atualmente é professor do curso de Ciência da Computação da Universidade Federal da Fronteira Sul. Tem experiência em informática na educação, realidade aumentada e virtual, e desenvolvimento de aplicações."
+  avatar: avatars/fabricio.herpich.png
+  github: herpich
+
+- id: ricardo.parizotto
+  name: Ricardo Parizotto
+  title: Dr.
+  email: ricardo.parizotto@uffs.edu.br
+  position: professor
+  lattes: http://lattes.cnpq.br/4984113730122971
+  bio: "Graduado em Ciência da Computação pela UFFS, mestre e doutor em Computação pela UFRGS. Atua em redes de computadores, com ênfase em redes programáveis, computação em rede e plano de dados programável."
+  bio_academic: "Possui graduação em Ciência da Computação pela Universidade Federal da Fronteira Sul (2016), mestrado em Computação pela Universidade Federal do Rio Grande do Sul (2020) e doutorado em Computação pela UFRGS (2024), com a tese In-network computing: overcoming constraints, failures, and configuration challenges. Atualmente é professor do curso de Ciência da Computação da Universidade Federal da Fronteira Sul. Tem experiência na área de Ciência da Computação, com ênfase em redes programáveis, computação em rede e plano de dados programável."
+  avatar: avatars/ricardo.parizotto.png
+  github: RicardoParizotto
+
   
   
