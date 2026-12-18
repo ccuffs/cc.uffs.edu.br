@@ -44,7 +44,7 @@ permalink: /sobre/
             Duração mínima de 8 semestres com aulas durante a tarde. Em caros excepcionais, existem aulas durante a manhã e noite. São ofertadas 50 vagas anuais para o bacharelado vespertino, com ingresso no primeiro semestre (meados de março).
         </p>
         <p class="mt-4">
-            <a class="btn btn-warning" href="https://www.uffs.edu.br/campi/chapeco/cursos/graduacao/ciencia-da-computacao/documentos">Projeto pedagógico</a>
+            <a class="btn btn-warning" href="/documentos/ppc/ppc-2025.pdf" download="PPC-2025-Ciencia-da-Computacao-UFFS.pdf">Projeto pedagógico</a>
             <a class="btn btn-warning ml-2" href="/grade">Grade</a>
         </p>
       </div>
@@ -55,7 +55,7 @@ permalink: /sobre/
             Duração mínima de 10 semestres com aulas durante a noite. Em caros excepcionais, existem aulas durante a manhã e tarde. São ofertadas 50 vagas anuais para o bacharelado noturno, com ingresso no segundo semestre (meados de agosto).
         </p>
         <p class="mt-4">
-            <a class="btn btn-primary" href="https://www.uffs.edu.br/campi/chapeco/cursos/graduacao/ciencia-da-computacao/documentos">Projeto pedagógico</a>
+            <a class="btn btn-primary" href="/documentos/ppc/ppc-2025.pdf" download="PPC-2025-Ciencia-da-Computacao-UFFS.pdf">Projeto pedagógico</a>
             <a class="btn btn-primary ml-2" href="/grade">Grade</a>
         </p>
       </div>

@@ -8,7 +8,7 @@ locale: en
 url: https://cc.uffs.edu.br
 feed:
   path: atom.xml
-cache_tag: 20201110
+cache_tag: 20261217
 
 # Dark mode
 dark: true
