@@ -1,0 +1,2644 @@
+# Matrizes extraídas dos PPCs oficiais em documentos/ppc/.
+{
+  "ppcs": [
+    {
+      "id": "2025",
+      "label": "PPC 2025",
+      "current": true,
+      "ato": "PPC Nº 3/CG CCMB CH/UFFS/2025",
+      "data": "24 de fevereiro de 2025",
+      "ingressos": "Ingressos a partir de 2023",
+      "horas": 3200,
+      "complemento": "210 h de atividades complementares e 260 h de extensão e cultura, além da carga dos componentes.",
+      "pdf": "/documentos/ppc/ppc-2025.pdf",
+      "arquivo": "PPC-2025-Ciencia-da-Computacao-UFFS.pdf",
+      "fonte": "https://boletim.uffs.edu.br/atos-normativos/ppc/cgccmbch/2025-0003",
+      "turnos": [
+        {
+          "id": "vespertino",
+          "nome": "Bacharelado vespertino",
+          "semestres": 8,
+          "componentes": [
+            {
+              "fase": "1ª",
+              "numero": "01",
+              "codigo": "GEX1163",
+              "nome": "Introdução à computação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Apresentação da universidade e da área de computação, com fundamentos de hardware, software e das primeiras ferramentas de desenvolvimento."
+            },
+            {
+              "fase": "1ª",
+              "numero": "02",
+              "codigo": "GEX1205",
+              "nome": "Introdução ao desenvolvimento web",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de construção de páginas e sistemas para a web."
+            },
+            {
+              "fase": "1ª",
+              "numero": "03",
+              "codigo": "GEX1206",
+              "nome": "Algoritmos e programação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de programação e criação de software. Desenvolvimento do raciocínio lógico para o desenvolvimento de algoritmos. Compreender como o computador executa programas. Desenvolver algoritmos utilizando os conceitos aprendidos."
+            },
+            {
+              "fase": "1ª",
+              "numero": "04",
+              "codigo": "GEX1053",
+              "nome": "Matemática C",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar conceitos e procedimentos matemáticos para analisar dados, elaborar modelos e resolver problemas. Sintetizar, deduzir, elaborar hipóteses etc, e argumentar com clareza e coerência utilizando elementos de linguagem matemática."
+            },
+            {
+              "fase": "1ª",
+              "numero": "05",
+              "codigo": "GLA0689",
+              "nome": "Produção textual acadêmica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "2ª",
+              "numero": "06",
+              "codigo": "GEN504",
+              "nome": "Circuitos digitais",
+              "horas": 60,
+              "pre": "01 (GEX1163)",
+              "descricao": "Fundamentos de Eletrônica. Famílias Lógicas. Simulação de Circuitos Lógicos. Álgebra de Boole etc."
+            },
+            {
+              "fase": "2ª",
+              "numero": "07",
+              "codigo": "GEX1207",
+              "nome": "Estruturas de dados I",
+              "horas": 60,
+              "pre": "03 (GEX1206)",
+              "descricao": "Conceitos básicos de complexidade de algoritmos. Alocação dinâmica de memória. Tipos Abstratos de Dados. Listas lineares e suas generalizações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "08",
+              "codigo": "GCH1992",
+              "nome": "Iniciação à prática de extensão",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Elaboração e desenvolvimento de um projeto de extensão ligado à comunidade, integrando a formação técnica à prática extensionista."
+            },
+            {
+              "fase": "2ª",
+              "numero": "09",
+              "codigo": "GEX1047",
+              "nome": "Estatística básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar ferramentas da estatística descritiva para interpretar, analisar e sintetizar dados estatísticos com vistas à compreensão de contextos diversos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "10",
+              "codigo": "GCH1739",
+              "nome": "História da fronteira sul",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreender o processo de formação da região sul do Brasil por meio da análise de aspectos históricos do contexto de povoamento, despovoamento e colonização."
+            },
+            {
+              "fase": "2ª",
+              "numero": "11",
+              "codigo": "GEX1142",
+              "nome": "Geometria analítica",
+              "horas": 60,
+              "pre": "04 (GEX1053)",
+              "descricao": "Sistema de coordenadas cartesianas. Vetores no plano e no espaço. Estudo analítico de retas e planos. Distâncias. Cônicas. Superfícies quádricas."
+            },
+            {
+              "fase": "3ª",
+              "numero": "12",
+              "codigo": "GEX1209",
+              "nome": "Sistemas digitais",
+              "horas": 60,
+              "pre": "06 (GEN504)",
+              "descricao": "Compreensão de conceitos e do funcionamento de circuitos digitais utilizados em computação, através da apresentação de técnicas de projeto e simulação e implementação usando linguagens de descrição de hardware e tecnologias de prototipação."
+            },
+            {
+              "fase": "3ª",
+              "numero": "13",
+              "codigo": "GEX1210",
+              "nome": "Estruturas de dados II",
+              "horas": 60,
+              "pre": "07 (GEX1207)",
+              "descricao": "Utilização de estruturas de dados avançadas para ordenação e pesquisa de informações. Construção de algoritmos para persistir dados e tratar dados persistidos. Analise e comparação de métodos de ordenação quadráticos e métodos recursivos."
+            },
+            {
+              "fase": "3ª",
+              "numero": "14",
+              "codigo": "GEX1211",
+              "nome": "Programação orientada a objetos",
+              "horas": 60,
+              "pre": "03 (GEX1206)",
+              "descricao": "Compreensão de conceitos fundamentais do paradigma de programação orientada a objetos e suas aplicações no desenvolvimento de soluções de software."
+            },
+            {
+              "fase": "3ª",
+              "numero": "15",
+              "codigo": "GCS0686",
+              "nome": "Meio ambiente, economia e sociedade",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão acerca dos principais conceitos que envolvem a Economia Política e a sustentabilidade do desenvolvimento das relações socioeconômicas e do meio ambiente."
+            },
+            {
+              "fase": "3ª",
+              "numero": "16",
+              "codigo": "GEX1144",
+              "nome": "Álgebra linear",
+              "horas": 60,
+              "pre": "11 (GEX1142)",
+              "descricao": "Estudo da resolução de equações lineares utilizando operações elementares. Estudo de matrizes, determinante. Compreensão de conceitos de transformação linear, autovalor e autovetor."
+            },
+            {
+              "fase": "3ª",
+              "numero": "17",
+              "codigo": "GEX1212",
+              "nome": "Probabilidade e estatística",
+              "horas": 60,
+              "pre": "09 (GEX1047)",
+              "descricao": "Estudo de elementos estatísticos discretos necessários para alguns tópicos em Ciência da Computação, como a análise do caso médio de algoritmos e os algoritmos probabilísticos."
+            },
+            {
+              "fase": "4ª",
+              "numero": "18",
+              "codigo": "GEX1213",
+              "nome": "Organização de computadores",
+              "horas": 60,
+              "pre": "06 e 07 (GEN504 e GEX1207)",
+              "descricao": "Conhecer os principais conceitos envolvidos na concepção da arquitetura e organização dos computadores, sabendo caracterizar e entender o funcionamento interno de um computador, dada uma certa arquitetura, reconhecendo o impacto de cada alternativa sobre fatores como desempenho e custo."
+            },
+            {
+              "fase": "4ª",
+              "numero": "19",
+              "codigo": "GEX1214",
+              "nome": "Banco de dados I",
+              "horas": 60,
+              "pre": "13 (GEX1210)",
+              "descricao": "Noções iniciais sobre o funcionamento de banco de dados. Executar um projeto de banco de dados relacional e manipular os dados armazenados."
+            },
+            {
+              "fase": "4ª",
+              "numero": "20",
+              "codigo": "GEX1215",
+              "nome": "Desenvolvimento de sistemas web",
+              "horas": 60,
+              "pre": "02, 03 e 14 (GEX1205, GEX1206 e GEX1211)",
+              "descricao": "Estudo e aplicação das principais técnicas utilizadas para o desenvolvimento de sistemas para a Web."
+            },
+            {
+              "fase": "4ª",
+              "numero": "21",
+              "codigo": "GEX1216",
+              "nome": "Engenharia de software I",
+              "horas": 60,
+              "pre": "14 (GEX1211)",
+              "descricao": "Compreensão do processo completo de desenvolvimento de produtos de software e os procedimentos necessários, com ênfase no planejamento e melhoria contínua."
+            },
+            {
+              "fase": "4ª",
+              "numero": "22",
+              "codigo": "GEX1143",
+              "nome": "Cálculo I",
+              "horas": 60,
+              "pre": "04 (GEX1053)",
+              "descricao": "Introdução as principais ferramentas do cálculo diferencial e integral de funções de uma variável, abordando suas aplicações."
+            },
+            {
+              "fase": "4ª",
+              "numero": "23",
+              "codigo": "GEX1217",
+              "nome": "Matemática discreta",
+              "horas": 60,
+              "pre": "04 (GEX1053)",
+              "descricao": "Compreensão de fundamentos matemáticos necessários às diversas disciplinas da Ciência da Computação. Estudo de elementos matemáticos discretos em aplicações computacionais."
+            },
+            {
+              "fase": "5ª",
+              "numero": "24",
+              "codigo": "GEX1218",
+              "nome": "Linguagens formais e autômatos",
+              "horas": 60,
+              "pre": "23 (GEX1217)",
+              "descricao": "Compreensão e aplicação de conceito de alfabeto, palavra, linguagem, gramática. Classificação formal de uma linguagem de acordo com a hierarquia de Chomsky."
+            },
+            {
+              "fase": "5ª",
+              "numero": "25",
+              "codigo": "GEN505",
+              "nome": "Grafos",
+              "horas": 60,
+              "pre": "07 (GEX1207)",
+              "descricao": "Compreensão de conceitos básicos em Teoria dos Grafos. Modelagem de problemas e situações diversas com grafos. Desenvolvimento da criatividade e das habilidades formais de demonstração através de exercícios sobre grafos e aplicações."
+            },
+            {
+              "fase": "5ª",
+              "numero": "26",
+              "codigo": "GEN506",
+              "nome": "Banco de dados II",
+              "horas": 60,
+              "pre": "19 (GEX1214)",
+              "descricao": "Estudo de como os sistemas gerenciadores de banco de dados relacionais (SGBDR) armazenam fisicamente os dados para acesso. Compreensão dos componentes dos SGBDR."
+            },
+            {
+              "fase": "5ª",
+              "numero": "27",
+              "codigo": "GEX1219",
+              "nome": "Sistemas operacionais",
+              "horas": 60,
+              "pre": "18 (GEX1213)",
+              "descricao": "Estudo e análise da estrutura, funcionalidades, os tipos e a evolução dos sistemas operacionais."
+            },
+            {
+              "fase": "5ª",
+              "numero": "28",
+              "codigo": "GCH1740",
+              "nome": "Introdução à filosofia",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos filosóficos da Modernidade. Tópicos de Ética e de Epistemologia."
+            },
+            {
+              "fase": "5ª",
+              "numero": "29",
+              "codigo": "GEX1146",
+              "nome": "Cálculo II",
+              "horas": 60,
+              "pre": "22 (GEX1143)",
+              "descricao": "Estudo de técnicas de integração de uma função de uma variável e aplicações na resolução de problemas. Introdução às principais ferramentas do cálculo diferencial e integral de funções de várias variáveis."
+            },
+            {
+              "fase": "6ª",
+              "numero": "30",
+              "codigo": "GEX1220",
+              "nome": "Teoria da computação",
+              "horas": 60,
+              "pre": "24 (GEX1218)",
+              "descricao": "Compreensão da importância da Teoria da Computação para a prática computacional através dos conceitos de Computabilidade, Decidibilidade, Complexidade e Tratabilidade. Desenvolvimento das habilidades de argumentação matemática e formal para demonstrações em Teoria da Computação."
+            },
+            {
+              "fase": "6ª",
+              "numero": "31",
+              "codigo": "GEX1221",
+              "nome": "Redes de computadores",
+              "horas": 60,
+              "pre": "27 (GEX1219)",
+              "descricao": "Compreensão das redes de computadores, conhecendo o modelo de referência OSI, a arquitetura TCP/IP e seus protocolos, equipamentos e principais aplicações."
+            },
+            {
+              "fase": "6ª",
+              "numero": "32",
+              "codigo": "GEX1222",
+              "nome": "Engenharia de software II",
+              "horas": 60,
+              "pre": "21 (GEX1216)",
+              "descricao": "Análise e desenvolvimento de software utilizando métricas e conceitos de gestão de projeto. Arquitetura de software. Noções de usabilidade e critérios ergonômicos."
+            },
+            {
+              "fase": "6ª",
+              "numero": "33",
+              "codigo": "GEX1223",
+              "nome": "Construção de compiladores",
+              "horas": 60,
+              "pre": "24 (GEX1218)",
+              "descricao": "Compreender a estrutura de compiladores, o processo de compilação no reconhecimento de linguagens e a geração/otimização de código. Construir analisadores léxicos e sintáticos."
+            },
+            {
+              "fase": "6ª",
+              "numero": "34",
+              "codigo": "GCS0877",
+              "nome": "Direitos e cidadania",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Permitir ao estudante uma compreensão adequada acerca dos interesses de classe, das ideologias e das elaborações retórico-discursivas subjacentes à categoria cidadania."
+            },
+            {
+              "fase": "6ª",
+              "numero": "35",
+              "codigo": "GEX1149",
+              "nome": "Cálculo numérico",
+              "horas": 60,
+              "pre": "29 (GEX1146)",
+              "descricao": "Abordar a resolução não algébrica de problemas matemáticos por meio de métodos numéricos, fazendo uso de ferramentas do cálculo diferencial e integral, da álgebra linear e de equações diferenciais ordinárias."
+            },
+            {
+              "fase": "7ª",
+              "numero": "36",
+              "codigo": "GEX1224",
+              "nome": "Linguagens de programação",
+              "horas": 60,
+              "pre": "14 (GEX1211)",
+              "descricao": "Entender a classificação das linguagens de programação e seu contexto histórico. Compreender os aspectos técnicos de implementação dos diferentes recursos oferecidos pelas principais linguagens. Adquirir a experiência de programar em paradigmas não usuais de programação a fins de comparação nos mais diversos contextos."
+            },
+            {
+              "fase": "7ª",
+              "numero": "37",
+              "codigo": "GEX1225",
+              "nome": "Inteligência artificial",
+              "horas": 60,
+              "pre": "07 e 17 (GEX1207 e GEX1212)",
+              "descricao": "Adquirir o conhecimento básico para trabalhar com as abordagens diferenciadas da Inteligência Artificial, objetivando simular comportamento inteligente através da máquina."
+            },
+            {
+              "fase": "7ª",
+              "numero": "38",
+              "codigo": "",
+              "nome": "Optativa I",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "39",
+              "codigo": "",
+              "nome": "Optativa II",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "40",
+              "codigo": "",
+              "nome": "Optativa III",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "41",
+              "codigo": "GEX1226",
+              "nome": "Trabalho de conclusão de curso I",
+              "horas": 90,
+              "pre": "32 e 27 (GEX1219 e GEX1222)",
+              "descricao": "Escrever um projeto científico na área de computação. Defender um projeto perante uma banca."
+            },
+            {
+              "fase": "8ª",
+              "numero": "42",
+              "codigo": "",
+              "nome": "Optativa IV",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "43",
+              "codigo": "",
+              "nome": "Optativa V",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "44",
+              "codigo": "GEX1227",
+              "nome": "Trabalho de conclusão de curso II",
+              "horas": 120,
+              "pre": "41 (GEX1226)",
+              "descricao": "Executar o projeto proposto no TCC I. Desenvolver o produto proposto no TCC I. Defender o resultado obtido perante uma banca."
+            }
+          ]
+        },
+        {
+          "id": "noturno",
+          "nome": "Bacharelado noturno",
+          "semestres": 10,
+          "componentes": [
+            {
+              "fase": "1ª",
+              "numero": "01",
+              "codigo": "GEX1163",
+              "nome": "Introdução à computação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Apresentação da universidade e da área de computação, com fundamentos de hardware, software e das primeiras ferramentas de desenvolvimento."
+            },
+            {
+              "fase": "1ª",
+              "numero": "02",
+              "codigo": "GEX1205",
+              "nome": "Introdução ao desenvolvimento web",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de construção de páginas e sistemas para a web."
+            },
+            {
+              "fase": "1ª",
+              "numero": "03",
+              "codigo": "GEX1206",
+              "nome": "Algoritmos e programação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de programação e criação de software. Desenvolvimento do raciocínio lógico para o desenvolvimento de algoritmos. Compreender como o computador executa programas. Desenvolver algoritmos utilizando os conceitos aprendidos."
+            },
+            {
+              "fase": "1ª",
+              "numero": "04",
+              "codigo": "GEX1053",
+              "nome": "Matemática C",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar conceitos e procedimentos matemáticos para analisar dados, elaborar modelos e resolver problemas. Sintetizar, deduzir, elaborar hipóteses etc, e argumentar com clareza e coerência utilizando elementos de linguagem matemática."
+            },
+            {
+              "fase": "1ª",
+              "numero": "05",
+              "codigo": "GLA0689",
+              "nome": "Produção textual acadêmica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "2ª",
+              "numero": "06",
+              "codigo": "GEN504",
+              "nome": "Circuitos digitais",
+              "horas": 60,
+              "pre": "01 (GEX1163)",
+              "descricao": "Fundamentos de Eletrônica. Famílias Lógicas. Simulação de Circuitos Lógicos. Álgebra de Boole etc."
+            },
+            {
+              "fase": "2ª",
+              "numero": "07",
+              "codigo": "GEX1207",
+              "nome": "Estruturas de dados I",
+              "horas": 60,
+              "pre": "03 (GEX1206)",
+              "descricao": "Conceitos básicos de complexidade de algoritmos. Alocação dinâmica de memória. Tipos Abstratos de Dados. Listas lineares e suas generalizações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "08",
+              "codigo": "GCH1992",
+              "nome": "Iniciação à prática de extensão",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Elaboração e desenvolvimento de um projeto de extensão ligado à comunidade, integrando a formação técnica à prática extensionista."
+            },
+            {
+              "fase": "2ª",
+              "numero": "09",
+              "codigo": "GEX1047",
+              "nome": "Estatística básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar ferramentas da estatística descritiva para interpretar, analisar e sintetizar dados estatísticos com vistas à compreensão de contextos diversos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "10",
+              "codigo": "GEX1142",
+              "nome": "Geometria analítica",
+              "horas": 60,
+              "pre": "04 (GEX1053)",
+              "descricao": "Sistema de coordenadas cartesianas. Vetores no plano e no espaço. Estudo analítico de retas e planos. Distâncias. Cônicas. Superfícies quádricas."
+            },
+            {
+              "fase": "3ª",
+              "numero": "11",
+              "codigo": "GEX1209",
+              "nome": "Sistemas digitais",
+              "horas": 60,
+              "pre": "06 (GEN504)",
+              "descricao": "Compreensão de conceitos e do funcionamento de circuitos digitais utilizados em computação, através da apresentação de técnicas de projeto e simulação e implementação usando linguagens de descrição de hardware e tecnologias de prototipação."
+            },
+            {
+              "fase": "3ª",
+              "numero": "12",
+              "codigo": "GEX1210",
+              "nome": "Estruturas de dados II",
+              "horas": 60,
+              "pre": "07 (GEX1207)",
+              "descricao": "Utilização de estruturas de dados avançadas para ordenação e pesquisa de informações. Construção de algoritmos para persistir dados e tratar dados persistidos. Analise e comparação de métodos de ordenação quadráticos e métodos recursivos."
+            },
+            {
+              "fase": "3ª",
+              "numero": "13",
+              "codigo": "GEX1211",
+              "nome": "Programação orientada a objetos",
+              "horas": 60,
+              "pre": "03 (GEX1206)",
+              "descricao": "Compreensão de conceitos fundamentais do paradigma de programação orientada a objetos e suas aplicações no desenvolvimento de soluções de software."
+            },
+            {
+              "fase": "3ª",
+              "numero": "14",
+              "codigo": "GEX1144",
+              "nome": "Álgebra linear",
+              "horas": 60,
+              "pre": "10 (GEX1142)",
+              "descricao": "Estudo da resolução de equações lineares utilizando operações elementares. Estudo de matrizes, determinante. Compreensão de conceitos de transformação linear, autovalor e autovetor."
+            },
+            {
+              "fase": "3ª",
+              "numero": "15",
+              "codigo": "GEX1212",
+              "nome": "Probabilidade e estatística",
+              "horas": 60,
+              "pre": "09 (GEX1047)",
+              "descricao": "Estudo de elementos estatísticos discretos necessários para alguns tópicos em Ciência da Computação, como a análise do caso médio de algoritmos e os algoritmos probabilísticos."
+            },
+            {
+              "fase": "4ª",
+              "numero": "16",
+              "codigo": "GEX1213",
+              "nome": "Organização de computadores",
+              "horas": 60,
+              "pre": "06 e 07 (GEN504 e GEX1207)",
+              "descricao": "Conhecer os principais conceitos envolvidos na concepção da arquitetura e organização dos computadores, sabendo caracterizar e entender o funcionamento interno de um computador, dada uma certa arquitetura, reconhecendo o impacto de cada alternativa sobre fatores como desempenho e custo."
+            },
+            {
+              "fase": "4ª",
+              "numero": "17",
+              "codigo": "GEX1214",
+              "nome": "Banco de dados I",
+              "horas": 60,
+              "pre": "12 (GEX1210)",
+              "descricao": "Noções iniciais sobre o funcionamento de banco de dados. Executar um projeto de banco de dados relacional e manipular os dados armazenados."
+            },
+            {
+              "fase": "4ª",
+              "numero": "18",
+              "codigo": "GEX1215",
+              "nome": "Desenvolvimento de sistemas web",
+              "horas": 60,
+              "pre": "02, 03 e 13 (GEX1205, GEX1206 e GEX1211)",
+              "descricao": "Estudo e aplicação das principais técnicas utilizadas para o desenvolvimento de sistemas para a Web."
+            },
+            {
+              "fase": "4ª",
+              "numero": "19",
+              "codigo": "GEX1216",
+              "nome": "Engenharia de software I",
+              "horas": 60,
+              "pre": "13 (GEX1211)",
+              "descricao": "Compreensão do processo completo de desenvolvimento de produtos de software e os procedimentos necessários, com ênfase no planejamento e melhoria contínua."
+            },
+            {
+              "fase": "4ª",
+              "numero": "20",
+              "codigo": "GEX1217",
+              "nome": "Matemática discreta",
+              "horas": 60,
+              "pre": "04 (GEX1053)",
+              "descricao": "Compreensão de fundamentos matemáticos necessários às diversas disciplinas da Ciência da Computação. Estudo de elementos matemáticos discretos em aplicações computacionais."
+            },
+            {
+              "fase": "5ª",
+              "numero": "21",
+              "codigo": "GEN505",
+              "nome": "Grafos",
+              "horas": 60,
+              "pre": "07 (GEX1207)",
+              "descricao": "Compreensão de conceitos básicos em Teoria dos Grafos. Modelagem de problemas e situações diversas com grafos. Desenvolvimento da criatividade e das habilidades formais de demonstração através de exercícios sobre grafos e aplicações."
+            },
+            {
+              "fase": "5ª",
+              "numero": "22",
+              "codigo": "GEN506",
+              "nome": "Banco de dados II",
+              "horas": 60,
+              "pre": "17 (GEX1214)",
+              "descricao": "Estudo de como os sistemas gerenciadores de banco de dados relacionais (SGBDR) armazenam fisicamente os dados para acesso. Compreensão dos componentes dos SGBDR."
+            },
+            {
+              "fase": "5ª",
+              "numero": "23",
+              "codigo": "GEX1219",
+              "nome": "Sistemas operacionais",
+              "horas": 60,
+              "pre": "16 (GEX1213)",
+              "descricao": "Estudo e análise da estrutura, funcionalidades, os tipos e a evolução dos sistemas operacionais."
+            },
+            {
+              "fase": "5ª",
+              "numero": "24",
+              "codigo": "GCH1740",
+              "nome": "Introdução à filosofia",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos filosóficos da Modernidade. Tópicos de Ética e de Epistemologia."
+            },
+            {
+              "fase": "5ª",
+              "numero": "25",
+              "codigo": "GCS0686",
+              "nome": "Meio ambiente, economia e sociedade",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão acerca dos principais conceitos que envolvem a Economia Política e a sustentabilidade do desenvolvimento das relações socioeconômicas e do meio ambiente."
+            },
+            {
+              "fase": "6ª",
+              "numero": "26",
+              "codigo": "GEX1221",
+              "nome": "Redes de computadores",
+              "horas": 60,
+              "pre": "23 (GEX1219)",
+              "descricao": "Compreensão das redes de computadores, conhecendo o modelo de referência OSI, a arquitetura TCP/IP e seus protocolos, equipamentos e principais aplicações."
+            },
+            {
+              "fase": "6ª",
+              "numero": "27",
+              "codigo": "GEX1222",
+              "nome": "Engenharia de software II",
+              "horas": 60,
+              "pre": "19 (GEX1216)",
+              "descricao": "Análise e desenvolvimento de software utilizando métricas e conceitos de gestão de projeto. Arquitetura de software. Noções de usabilidade e critérios ergonômicos."
+            },
+            {
+              "fase": "6ª",
+              "numero": "28",
+              "codigo": "",
+              "nome": "Optativa I",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "6ª",
+              "numero": "29",
+              "codigo": "GCH1739",
+              "nome": "História da fronteira sul",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreender o processo de formação da região sul do Brasil por meio da análise de aspectos históricos do contexto de povoamento, despovoamento e colonização."
+            },
+            {
+              "fase": "6ª",
+              "numero": "30",
+              "codigo": "GEX1143",
+              "nome": "Cálculo I",
+              "horas": 60,
+              "pre": "04 (GEX1053)",
+              "descricao": "Introdução as principais ferramentas do cálculo diferencial e integral de funções de uma variável, abordando suas aplicações."
+            },
+            {
+              "fase": "7ª",
+              "numero": "31",
+              "codigo": "GEX1218",
+              "nome": "Linguagens formais e autômatos",
+              "horas": 60,
+              "pre": "20 (GEX1217)",
+              "descricao": "Compreensão e aplicação de conceito de alfabeto, palavra, linguagem, gramática. Classificação formal de uma linguagem de acordo com a hierarquia de Chomsky."
+            },
+            {
+              "fase": "7ª",
+              "numero": "32",
+              "codigo": "GEX1224",
+              "nome": "Linguagens de programação",
+              "horas": 60,
+              "pre": "13 (GEX1211)",
+              "descricao": "Entender a classificação das linguagens de programação e seu contexto histórico. Compreender os aspectos técnicos de implementação dos diferentes recursos oferecidos pelas principais linguagens. Adquirir a experiência de programar em paradigmas não usuais de programação a fins de comparação nos mais diversos contextos."
+            },
+            {
+              "fase": "7ª",
+              "numero": "33",
+              "codigo": "GEX1225",
+              "nome": "Inteligência artificial",
+              "horas": 60,
+              "pre": "07 e 15 (GEX1207 e GEX1212)",
+              "descricao": "Adquirir o conhecimento básico para trabalhar com as abordagens diferenciadas da Inteligência Artificial, objetivando simular comportamento inteligente através da máquina."
+            },
+            {
+              "fase": "7ª",
+              "numero": "34",
+              "codigo": "",
+              "nome": "Optativa II",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "35",
+              "codigo": "GEX1146",
+              "nome": "Cálculo II",
+              "horas": 60,
+              "pre": "30 (GEX1143)",
+              "descricao": "Estudo de técnicas de integração de uma função de uma variável e aplicações na resolução de problemas. Introdução às principais ferramentas do cálculo diferencial e integral de funções de várias variáveis."
+            },
+            {
+              "fase": "8ª",
+              "numero": "36",
+              "codigo": "GEX1220",
+              "nome": "Teoria da computação",
+              "horas": 60,
+              "pre": "31 (GEX1218)",
+              "descricao": "Compreensão da importância da Teoria da Computação para a prática computacional através dos conceitos de Computabilidade, Decidibilidade, Complexidade e Tratabilidade. Desenvolvimento das habilidades de argumentação matemática e formal para demonstrações em Teoria da Computação."
+            },
+            {
+              "fase": "8ª",
+              "numero": "37",
+              "codigo": "GEX1223",
+              "nome": "Construção de compiladores",
+              "horas": 60,
+              "pre": "31 (GEX1218)",
+              "descricao": "Compreender a estrutura de compiladores, o processo de compilação no reconhecimento de linguagens e a geração/otimização de código. Construir analisadores léxicos e sintáticos."
+            },
+            {
+              "fase": "8ª",
+              "numero": "38",
+              "codigo": "",
+              "nome": "Optativa III",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "39",
+              "codigo": "GCS0877",
+              "nome": "Direitos e cidadania",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Permitir ao estudante uma compreensão adequada acerca dos interesses de classe, das ideologias e das elaborações retórico-discursivas subjacentes à categoria cidadania."
+            },
+            {
+              "fase": "8ª",
+              "numero": "40",
+              "codigo": "GEX1149",
+              "nome": "Cálculo numérico",
+              "horas": 60,
+              "pre": "35 (GEX1146)",
+              "descricao": "Abordar a resolução não algébrica de problemas matemáticos por meio de métodos numéricos, fazendo uso de ferramentas do cálculo diferencial e integral, da álgebra linear e de equações diferenciais ordinárias."
+            },
+            {
+              "fase": "9ª",
+              "numero": "41",
+              "codigo": "",
+              "nome": "Optativa IV",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "9ª",
+              "numero": "42",
+              "codigo": "",
+              "nome": "Optativa V",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "9ª",
+              "numero": "43",
+              "codigo": "GEX1226",
+              "nome": "Trabalho de conclusão de curso I",
+              "horas": 90,
+              "pre": "23 e 27 (GEX1219 e GEX1222)",
+              "descricao": "Escrever um projeto científico na área de computação. Defender um projeto perante uma banca."
+            },
+            {
+              "fase": "10ª",
+              "numero": "44",
+              "codigo": "GEX1227",
+              "nome": "Trabalho de conclusão de curso II",
+              "horas": 120,
+              "pre": "43 (GEX1226)",
+              "descricao": "Executar o projeto proposto no TCC I. Desenvolver o produto proposto no TCC I. Defender o resultado obtido perante uma banca."
+            }
+          ]
+        }
+      ],
+      "optativas": [
+        {
+          "numero": "45",
+          "codigo": "GEX1228",
+          "nome": "Segurança e auditoria de sistemas",
+          "horas": 60,
+          "pre_vespertino": "30 (GEX1220)",
+          "pre_noturno": "36 (GEX1220)"
+        },
+        {
+          "numero": "46",
+          "codigo": "GCS813",
+          "nome": "Gestão da inovação",
+          "horas": 60,
+          "pre_vespertino": "32 (GEX1222)",
+          "pre_noturno": "27 (GEX1222)"
+        },
+        {
+          "numero": "47",
+          "codigo": "GCS815",
+          "nome": "Empreendedorismo e criação de negócios",
+          "horas": 60,
+          "pre_vespertino": "32 (GEX1222)",
+          "pre_noturno": "27 (GEX1222)"
+        },
+        {
+          "numero": "48",
+          "codigo": "GEX1229",
+          "nome": "Computação gráfica",
+          "horas": 60,
+          "pre_vespertino": "07 e 16 (GEX1207 e GEX1144)",
+          "pre_noturno": "07 e 14 (GEX1207 e GEX1144)"
+        },
+        {
+          "numero": "49",
+          "codigo": "GEX1230",
+          "nome": "Modelagem e simulação",
+          "horas": 60,
+          "pre_vespertino": "17 (GEX1212)",
+          "pre_noturno": "15 (GEX1212)"
+        },
+        {
+          "numero": "50",
+          "codigo": "GLA045",
+          "nome": "Língua brasileira de sinais (Libras)",
+          "horas": 60,
+          "pre_vespertino": "",
+          "pre_noturno": ""
+        },
+        {
+          "numero": "51–70",
+          "codigo": "GEX623 a GEX642",
+          "nome": "Tópicos especiais em computação I a XX",
+          "horas": 60,
+          "pre_vespertino": "",
+          "pre_noturno": ""
+        },
+        {
+          "numero": "71–80",
+          "codigo": "GEX643 a GEX652",
+          "nome": "Tópicos especiais em computação XXI a XXX",
+          "horas": 30,
+          "pre_vespertino": "",
+          "pre_noturno": ""
+        },
+        {
+          "numero": "81",
+          "codigo": "GEX621",
+          "nome": "Análise de algoritmos",
+          "horas": 60,
+          "pre_vespertino": "13 (GEX1210)",
+          "pre_noturno": "12 (GEX1210)"
+        },
+        {
+          "numero": "82",
+          "codigo": "GEX517",
+          "nome": "Álgebra",
+          "horas": 60,
+          "pre_vespertino": "16 (GEX1144)",
+          "pre_noturno": "14 (GEX1144)"
+        },
+        {
+          "numero": "83",
+          "codigo": "GEX656",
+          "nome": "Tecnologia e desenvolvimento",
+          "horas": 60,
+          "pre_vespertino": "",
+          "pre_noturno": ""
+        },
+        {
+          "numero": "84–103",
+          "codigo": "GEX1081 a GEX1100",
+          "nome": "Tópicos especiais em computação XXXI a L",
+          "horas": 60,
+          "pre_vespertino": "",
+          "pre_noturno": ""
+        },
+        {
+          "numero": "104",
+          "codigo": "GCS817",
+          "nome": "Planejamento e gestão de projetos",
+          "horas": 60,
+          "pre_vespertino": "27 (GEX1222)",
+          "pre_noturno": "27 (GEX1222)"
+        },
+        {
+          "numero": "105",
+          "codigo": "GCH1993",
+          "nome": "Projeto de integração de extensão",
+          "horas": 180,
+          "pre_vespertino": "",
+          "pre_noturno": ""
+        },
+        {
+          "numero": "106",
+          "codigo": "GCS320",
+          "nome": "Empreendedorismo",
+          "horas": 60,
+          "pre_vespertino": "",
+          "pre_noturno": ""
+        },
+        {
+          "numero": "107",
+          "codigo": "GCH290",
+          "nome": "Iniciação à prática científica",
+          "horas": 60,
+          "pre_vespertino": "",
+          "pre_noturno": "",
+          "nota": "Incluído pela Resolução nº 18/2025 do colegiado."
+        }
+      ]
+    },
+    {
+      "id": "2018",
+      "label": "PPC 2018",
+      "current": false,
+      "ato": "PPC Nº 2/CG CCMB CH/UFFS/2017",
+      "data": "2 de outubro de 2017",
+      "ingressos": "Ingressos a partir de 2018",
+      "horas": 3210,
+      "complemento": "300 h de atividades complementares, além da carga dos componentes.",
+      "nota": "Pré-requisitos conforme o boletim consolidado, já com as alterações de Computação gráfica (Resolução nº 11/2024) e de TCC I (Resolução nº 19/2025).",
+      "pdf": "/documentos/ppc/ppc-2018.pdf",
+      "arquivo": "PPC-2018-Ciencia-da-Computacao-UFFS.pdf",
+      "fonte": "https://boletim.uffs.edu.br/atos-normativos/ppc/cgccmbch/2017-0002",
+      "turnos": [
+        {
+          "id": "vespertino",
+          "nome": "Bacharelado vespertino",
+          "semestres": 8,
+          "componentes": [
+            {
+              "fase": "1ª",
+              "numero": "01",
+              "codigo": "GEX208",
+              "nome": "Informática básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos de informática. Conhecimentos de sistemas operacionais. Utilização da rede mundial de computadores. Ambientes virtuais de aprendizagem."
+            },
+            {
+              "fase": "1ª",
+              "numero": "02",
+              "codigo": "GEX213",
+              "nome": "Matemática C",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar conceitos e procedimentos matemáticos para analisar dados, elaborar modelos e resolver problemas. Sintetizar, deduzir, elaborar hipóteses etc, e argumentar com clareza e coerência utilizando elementos de linguagem matemática."
+            },
+            {
+              "fase": "1ª",
+              "numero": "03",
+              "codigo": "GCH293",
+              "nome": "Introdução à filosofia",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos filosóficos da Modernidade. Tópicos de Ética e de Epistemologia."
+            },
+            {
+              "fase": "1ª",
+              "numero": "04",
+              "codigo": "GEX003",
+              "nome": "Algoritmos e programação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de programação e criação de software. Desenvolvimento do raciocínio lógico para o desenvolvimento de algoritmos. Compreender como o computador executa programas. Desenvolver algoritmos utilizando os conceitos aprendidos."
+            },
+            {
+              "fase": "1ª",
+              "numero": "05",
+              "codigo": "GEX210",
+              "nome": "Estatística básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar ferramentas da estatística descritiva para interpretar, analisar e sintetizar dados estatísticos com vistas à compreensão de contextos diversos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "06",
+              "codigo": "GEX178",
+              "nome": "Cálculo I",
+              "horas": 60,
+              "pre": "02 (GEX213)",
+              "descricao": "Introdução as principais ferramentas do cálculo diferencial e integral de funções de uma variável, abordando suas aplicações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "07",
+              "codigo": "GEN253",
+              "nome": "Circuitos digitais",
+              "horas": 60,
+              "pre": "01 (GEX208) e 04 (GEX003)",
+              "descricao": "Fundamentos de Eletrônica. Famílias Lógicas. Simulação de Circuitos Lógicos. Álgebra de Boole etc."
+            },
+            {
+              "fase": "2ª",
+              "numero": "08",
+              "codigo": "GEX605",
+              "nome": "Estruturas de dados",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Conceitos básicos de complexidade de algoritmos. Alocação dinâmica de memória. Tipos Abstratos de Dados. Listas lineares e suas generalizações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "09",
+              "codigo": "GEX055",
+              "nome": "Probabilidade e estatística",
+              "horas": 60,
+              "pre": "05 (GEX210)",
+              "descricao": "Estudo de elementos estatísticos discretos necessários para alguns tópicos em Ciência da Computação, como a análise do caso médio de algoritmos e os algoritmos probabilísticos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "10",
+              "codigo": "GLA104",
+              "nome": "Produção textual acadêmica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "2ª",
+              "numero": "11",
+              "codigo": "GEX195",
+              "nome": "Geometria analítica",
+              "horas": 60,
+              "pre": "02 (GEX213)",
+              "descricao": "Sistema de coordenadas cartesianas. Vetores no plano e no espaço. Estudo analítico de retas e planos. Distâncias. Cônicas. Superfícies quádricas."
+            },
+            {
+              "fase": "3ª",
+              "numero": "12",
+              "codigo": "GEX606",
+              "nome": "Sistemas digitais",
+              "horas": 60,
+              "pre": "07 (GEN253)",
+              "descricao": "Compreensão de conceitos e do funcionamento de circuitos digitais utilizados em computação, através da apresentação de técnicas de projeto e simulação e implementação usando linguagens de descrição de hardware e tecnologias de prototipação."
+            },
+            {
+              "fase": "3ª",
+              "numero": "13",
+              "codigo": "GEX608",
+              "nome": "Matemática discreta",
+              "horas": 60,
+              "pre": "02 (GEX213)",
+              "descricao": "Compreensão de fundamentos matemáticos necessários às diversas disciplinas da Ciência da Computação. Estudo de elementos matemáticos discretos em aplicações computacionais."
+            },
+            {
+              "fase": "3ª",
+              "numero": "14",
+              "codigo": "GEX609",
+              "nome": "Pesquisa e ordenação de dados",
+              "horas": 60,
+              "pre": "08 (GEX605)",
+              "descricao": "Utilização de estruturas de dados avançadas para ordenação e pesquisa de informações. Construção de algoritmos para persistir dados e tratar dados persistidos. Analise e comparação de métodos de ordenação quadráticos e métodos recursivos."
+            },
+            {
+              "fase": "3ª",
+              "numero": "15",
+              "codigo": "GEX098",
+              "nome": "Programação I",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Compreensão de conceitos fundamentais do paradigma de programação orientada a objetos e suas aplicações no desenvolvimento de soluções de software."
+            },
+            {
+              "fase": "3ª",
+              "numero": "16",
+              "codigo": "GEX607",
+              "nome": "Álgebra linear",
+              "horas": 60,
+              "pre": "11 (GEX195)",
+              "descricao": "Estudo da resolução de equações lineares utilizando operações elementares. Estudo de matrizes, determinante. Compreensão de conceitos de transformação linear, autovalor e autovetor."
+            },
+            {
+              "fase": "3ª",
+              "numero": "17",
+              "codigo": "GEX392",
+              "nome": "Cálculo II",
+              "horas": 60,
+              "pre": "06 (GEX178)",
+              "descricao": "Estudo de técnicas de integração de uma função de uma variável e aplicações na resolução de problemas. Introdução às principais ferramentas do cálculo diferencial e integral de funções de várias variáveis."
+            },
+            {
+              "fase": "4ª",
+              "numero": "18",
+              "codigo": "GEX612",
+              "nome": "Organização de computadores",
+              "horas": 60,
+              "pre": "07 (GEN253)",
+              "descricao": "Conhecer os principais conceitos envolvidos na concepção da arquitetura e organização dos computadores, sabendo caracterizar e entender o funcionamento interno de um computador, dada uma certa arquitetura, reconhecendo o impacto de cada alternativa sobre fatores como desempenho e custo."
+            },
+            {
+              "fase": "4ª",
+              "numero": "19",
+              "codigo": "GEX090",
+              "nome": "Banco de dados I",
+              "horas": 60,
+              "pre": "14 (GEX609)",
+              "descricao": "Noções iniciais sobre o funcionamento de banco de dados. Executar um projeto de banco de dados relacional e manipular os dados armazenados."
+            },
+            {
+              "fase": "4ª",
+              "numero": "20",
+              "codigo": "GEX613",
+              "nome": "Programação II",
+              "horas": 60,
+              "pre": "15 (GEX098)",
+              "descricao": "Estudo e aplicação das principais técnicas utilizadas para o desenvolvimento de sistemas para a Web."
+            },
+            {
+              "fase": "4ª",
+              "numero": "21",
+              "codigo": "GCH290",
+              "nome": "Iniciação à prática científica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Proporcionar reflexões sobre as relações existentes entre universidade, sociedade e conhecimento científico e fornecer instrumentos para iniciar o acadêmico na prática da atividade científica."
+            },
+            {
+              "fase": "4ª",
+              "numero": "22",
+              "codigo": "GEX615",
+              "nome": "Engenharia de software I",
+              "horas": 60,
+              "pre": "15 (GEX098)",
+              "descricao": "Compreensão do processo completo de desenvolvimento de produtos de software e os procedimentos necessários, com ênfase no planejamento e melhoria contínua."
+            },
+            {
+              "fase": "4ª",
+              "numero": "23",
+              "codigo": "GEN254",
+              "nome": "Grafos",
+              "horas": 60,
+              "pre": "08 (GEX605) e 13 (GEX608)",
+              "descricao": "Compreensão de conceitos básicos em Teoria dos Grafos. Modelagem de problemas e situações diversas com grafos. Desenvolvimento da criatividade e das habilidades formais de demonstração através de exercícios sobre grafos e aplicações."
+            },
+            {
+              "fase": "5ª",
+              "numero": "24",
+              "codigo": "GCS238",
+              "nome": "Meio ambiente, economia e sociedade",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão acerca dos principais conceitos que envolvem a Economia Política e a sustentabilidade do desenvolvimento das relações socioeconômicas e do meio ambiente."
+            },
+            {
+              "fase": "5ª",
+              "numero": "25",
+              "codigo": "GEX091",
+              "nome": "Banco de dados II",
+              "horas": 60,
+              "pre": "19 (GEX090)",
+              "descricao": "Estudo de como os sistemas gerenciadores de banco de dados relacionais (SGBDR) armazenam fisicamente os dados para acesso. Compreensão dos componentes dos SGBDR."
+            },
+            {
+              "fase": "5ª",
+              "numero": "26",
+              "codigo": "GEX107",
+              "nome": "Computação gráfica",
+              "horas": 60,
+              "pre": "08 (GEX605)",
+              "descricao": "Dominar os principais conceitos e técnicas da Computação Gráfica 2D e 3D."
+            },
+            {
+              "fase": "5ª",
+              "numero": "27",
+              "codigo": "GEX101",
+              "nome": "Linguagens formais e autômatos",
+              "horas": 60,
+              "pre": "13 (GEX608)",
+              "descricao": "Compreensão e aplicação de conceito de alfabeto, palavra, linguagem, gramática. Classificação formal de uma linguagem de acordo com a hierarquia de Chomsky."
+            },
+            {
+              "fase": "5ª",
+              "numero": "28",
+              "codigo": "GEX616",
+              "nome": "Engenharia de software II",
+              "horas": 60,
+              "pre": "22 (GEX615)",
+              "descricao": "Análise e desenvolvimento de software utilizando métricas e conceitos de gestão de projeto. Arquitetura de software. Noções de usabilidade e critérios ergonômicos."
+            },
+            {
+              "fase": "5ª",
+              "numero": "29",
+              "codigo": "GEX110",
+              "nome": "Sistemas operacionais",
+              "horas": 60,
+              "pre": "18 (GEX612)",
+              "descricao": "Estudo e análise da estrutura, funcionalidades, os tipos e a evolução dos sistemas operacionais."
+            },
+            {
+              "fase": "6ª",
+              "numero": "30",
+              "codigo": "GCH292",
+              "nome": "História da fronteira sul",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreender o processo de formação da região sul do Brasil por meio da análise de aspectos históricos do contexto de povoamento, despovoamento e colonização."
+            },
+            {
+              "fase": "6ª",
+              "numero": "31",
+              "codigo": "",
+              "nome": "Optativa I",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "6ª",
+              "numero": "32",
+              "codigo": "GEX105",
+              "nome": "Redes de computadores",
+              "horas": 60,
+              "pre": "29 (GEX110)",
+              "descricao": "Compreensão das redes de computadores, conhecendo o modelo de referência OSI, a arquitetura TCP/IP e seus protocolos, equipamentos e principais aplicações."
+            },
+            {
+              "fase": "6ª",
+              "numero": "33",
+              "codigo": "GCS580",
+              "nome": "Planejamento e gestão de projetos",
+              "horas": 60,
+              "pre": "28 (GEX616)",
+              "descricao": "Planejar e gerenciar projetos de software utilizando metodologias de gerenciamento de projetos adequadas."
+            },
+            {
+              "fase": "6ª",
+              "numero": "34",
+              "codigo": "GEX614",
+              "nome": "Teoria da computação",
+              "horas": 60,
+              "pre": "23 (GEN254)",
+              "descricao": "Compreensão da importância da Teoria da Computação para a prática computacional através dos conceitos de Computabilidade, Decidibilidade, Complexidade e Tratabilidade. Desenvolvimento das habilidades de argumentação matemática e formal para demonstrações em Teoria da Computação."
+            },
+            {
+              "fase": "6ª",
+              "numero": "35",
+              "codigo": "GEX108",
+              "nome": "Construção de compiladores",
+              "horas": 60,
+              "pre": "27 (GEX101)",
+              "descricao": "Compreender a estrutura de compiladores, o processo de compilação no reconhecimento de linguagens e a geração/otimização de código. Construir analisadores léxicos e sintáticos."
+            },
+            {
+              "fase": "7ª",
+              "numero": "36",
+              "codigo": "GEX617",
+              "nome": "Linguagens de programação",
+              "horas": 60,
+              "pre": "15 (GEX098)",
+              "descricao": "Entender a classificação das linguagens de programação e seu contexto histórico. Compreender os aspectos técnicos de implementação dos diferentes recursos oferecidos pelas principais linguagens. Adquirir a experiência de programar em paradigmas não usuais de programação a fins de comparação nos mais diversos contextos."
+            },
+            {
+              "fase": "7ª",
+              "numero": "37",
+              "codigo": "GEX618",
+              "nome": "Inteligência artificial",
+              "horas": 60,
+              "pre": "04 (GEX003) e 09 (GEX055)",
+              "descricao": "Adquirir o conhecimento básico para trabalhar com as abordagens diferenciadas da Inteligência Artificial, objetivando simular comportamento inteligente através da máquina."
+            },
+            {
+              "fase": "7ª",
+              "numero": "38",
+              "codigo": "",
+              "nome": "Optativa II",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "39",
+              "codigo": "GEX395",
+              "nome": "Cálculo numérico",
+              "horas": 60,
+              "pre": "04 (GEX003) e 17 (GEX392)",
+              "descricao": "Abordar a resolução não algébrica de problemas matemáticos por meio de métodos numéricos, fazendo uso de ferramentas do cálculo diferencial e integral, da álgebra linear e de equações diferenciais ordinárias."
+            },
+            {
+              "fase": "7ª",
+              "numero": "40",
+              "codigo": "",
+              "nome": "Optativa III",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "41",
+              "codigo": "GEX657",
+              "nome": "Trabalho de conclusão de curso I",
+              "horas": 150,
+              "pre": "28 (GEX616) e 29 (GEX110) e 120 créditos (1800 horas) contabilizados",
+              "descricao": "Escrever um projeto científico na área de computação. Defender um projeto perante uma banca."
+            },
+            {
+              "fase": "8ª",
+              "numero": "42",
+              "codigo": "",
+              "nome": "Optativa IV",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "43",
+              "codigo": "",
+              "nome": "Optativa V",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "44",
+              "codigo": "GEX658",
+              "nome": "Trabalho de conclusão de curso II",
+              "horas": 180,
+              "pre": "41 (GEX657)",
+              "descricao": "Executar o projeto proposto no TCC I. Desenvolver o produto proposto no TCC I. Defender o resultado obtido perante uma banca."
+            },
+            {
+              "fase": "8ª",
+              "numero": "45",
+              "codigo": "GCS239",
+              "nome": "Direitos e cidadania",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Permitir ao estudante uma compreensão adequada acerca dos interesses de classe, das ideologias e das elaborações retórico-discursivas subjacentes à categoria cidadania."
+            }
+          ]
+        },
+        {
+          "id": "noturno",
+          "nome": "Bacharelado noturno",
+          "semestres": 10,
+          "componentes": [
+            {
+              "fase": "1ª",
+              "numero": "01",
+              "codigo": "GEX208",
+              "nome": "Informática básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos de informática. Conhecimentos de sistemas operacionais. Utilização da rede mundial de computadores. Ambientes virtuais de aprendizagem."
+            },
+            {
+              "fase": "1ª",
+              "numero": "02",
+              "codigo": "GEX213",
+              "nome": "Matemática C",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar conceitos e procedimentos matemáticos para analisar dados, elaborar modelos e resolver problemas. Sintetizar, deduzir, elaborar hipóteses etc, e argumentar com clareza e coerência utilizando elementos de linguagem matemática."
+            },
+            {
+              "fase": "1ª",
+              "numero": "03",
+              "codigo": "GCH293",
+              "nome": "Introdução à filosofia",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos filosóficos da Modernidade. Tópicos de Ética e de Epistemologia."
+            },
+            {
+              "fase": "1ª",
+              "numero": "04",
+              "codigo": "GEX003",
+              "nome": "Algoritmos e programação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de programação e criação de software. Desenvolvimento do raciocínio lógico para o desenvolvimento de algoritmos. Compreender como o computador executa programas. Desenvolver algoritmos utilizando os conceitos aprendidos."
+            },
+            {
+              "fase": "1ª",
+              "numero": "05",
+              "codigo": "GEX210",
+              "nome": "Estatística básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar ferramentas da estatística descritiva para interpretar, analisar e sintetizar dados estatísticos com vistas à compreensão de contextos diversos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "06",
+              "codigo": "GEX178",
+              "nome": "Cálculo I",
+              "horas": 60,
+              "pre": "02 (GEX213)",
+              "descricao": "Introdução as principais ferramentas do cálculo diferencial e integral de funções de uma variável, abordando suas aplicações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "07",
+              "codigo": "GEN253",
+              "nome": "Circuitos digitais",
+              "horas": 60,
+              "pre": "01 (GEX208) e 04 (GEX003)",
+              "descricao": "Fundamentos de Eletrônica. Famílias Lógicas. Simulação de Circuitos Lógicos. Álgebra de Boole etc."
+            },
+            {
+              "fase": "2ª",
+              "numero": "08",
+              "codigo": "GEX605",
+              "nome": "Estruturas de dados",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Conceitos básicos de complexidade de algoritmos. Alocação dinâmica de memória. Tipos Abstratos de Dados. Listas lineares e suas generalizações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "09",
+              "codigo": "GEX055",
+              "nome": "Probabilidade e estatística",
+              "horas": 60,
+              "pre": "05 (GEX210)",
+              "descricao": "Estudo de elementos estatísticos discretos necessários para alguns tópicos em Ciência da Computação, como a análise do caso médio de algoritmos e os algoritmos probabilísticos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "10",
+              "codigo": "GLA104",
+              "nome": "Produção textual acadêmica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "3ª",
+              "numero": "11",
+              "codigo": "GEX606",
+              "nome": "Sistemas digitais",
+              "horas": 60,
+              "pre": "07 (GEN253)",
+              "descricao": "Compreensão de conceitos e do funcionamento de circuitos digitais utilizados em computação, através da apresentação de técnicas de projeto e simulação e implementação usando linguagens de descrição de hardware e tecnologias de prototipação."
+            },
+            {
+              "fase": "3ª",
+              "numero": "12",
+              "codigo": "GEX608",
+              "nome": "Matemática discreta",
+              "horas": 60,
+              "pre": "02 (GEX213)",
+              "descricao": "Compreensão de fundamentos matemáticos necessários às diversas disciplinas da Ciência da Computação. Estudo de elementos matemáticos discretos em aplicações computacionais."
+            },
+            {
+              "fase": "3ª",
+              "numero": "13",
+              "codigo": "GEX609",
+              "nome": "Pesquisa e ordenação de dados",
+              "horas": 60,
+              "pre": "08 (GEX605)",
+              "descricao": "Utilização de estruturas de dados avançadas para ordenação e pesquisa de informações. Construção de algoritmos para persistir dados e tratar dados persistidos. Analise e comparação de métodos de ordenação quadráticos e métodos recursivos."
+            },
+            {
+              "fase": "3ª",
+              "numero": "14",
+              "codigo": "GEX098",
+              "nome": "Programação I",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Compreensão de conceitos fundamentais do paradigma de programação orientada a objetos e suas aplicações no desenvolvimento de soluções de software."
+            },
+            {
+              "fase": "3ª",
+              "numero": "15",
+              "codigo": "GEX392",
+              "nome": "Cálculo II",
+              "horas": 60,
+              "pre": "06 (GEX178)",
+              "descricao": "Estudo de técnicas de integração de uma função de uma variável e aplicações na resolução de problemas. Introdução às principais ferramentas do cálculo diferencial e integral de funções de várias variáveis."
+            },
+            {
+              "fase": "4ª",
+              "numero": "16",
+              "codigo": "GEX612",
+              "nome": "Organização de computadores",
+              "horas": 60,
+              "pre": "07 (GEN253)",
+              "descricao": "Conhecer os principais conceitos envolvidos na concepção da arquitetura e organização dos computadores, sabendo caracterizar e entender o funcionamento interno de um computador, dada uma certa arquitetura, reconhecendo o impacto de cada alternativa sobre fatores como desempenho e custo."
+            },
+            {
+              "fase": "4ª",
+              "numero": "17",
+              "codigo": "GEX090",
+              "nome": "Banco de dados I",
+              "horas": 60,
+              "pre": "13 (GEX609)",
+              "descricao": "Noções iniciais sobre o funcionamento de banco de dados. Executar um projeto de banco de dados relacional e manipular os dados armazenados."
+            },
+            {
+              "fase": "4ª",
+              "numero": "18",
+              "codigo": "GEX613",
+              "nome": "Programação II",
+              "horas": 60,
+              "pre": "14 (GEX098)",
+              "descricao": "Estudo e aplicação das principais técnicas utilizadas para o desenvolvimento de sistemas para a Web."
+            },
+            {
+              "fase": "4ª",
+              "numero": "19",
+              "codigo": "GEX195",
+              "nome": "Geometria analítica",
+              "horas": 60,
+              "pre": "02 (GEX213)",
+              "descricao": "Sistema de coordenadas cartesianas. Vetores no plano e no espaço. Estudo analítico de retas e planos. Distâncias. Cônicas. Superfícies quádricas."
+            },
+            {
+              "fase": "4ª",
+              "numero": "20",
+              "codigo": "GEX615",
+              "nome": "Engenharia de software I",
+              "horas": 60,
+              "pre": "14 (GEX098)",
+              "descricao": "Compreensão do processo completo de desenvolvimento de produtos de software e os procedimentos necessários, com ênfase no planejamento e melhoria contínua."
+            },
+            {
+              "fase": "5ª",
+              "numero": "21",
+              "codigo": "GEX091",
+              "nome": "Banco de dados II",
+              "horas": 60,
+              "pre": "17 (GEX090)",
+              "descricao": "Estudo de como os sistemas gerenciadores de banco de dados relacionais (SGBDR) armazenam fisicamente os dados para acesso. Compreensão dos componentes dos SGBDR."
+            },
+            {
+              "fase": "5ª",
+              "numero": "22",
+              "codigo": "GEX110",
+              "nome": "Sistemas operacionais",
+              "horas": 60,
+              "pre": "16 (GEX612)",
+              "descricao": "Estudo e análise da estrutura, funcionalidades, os tipos e a evolução dos sistemas operacionais."
+            },
+            {
+              "fase": "5ª",
+              "numero": "23",
+              "codigo": "GEX101",
+              "nome": "Linguagens formais e autômatos",
+              "horas": 60,
+              "pre": "12 (GEX608)",
+              "descricao": "Compreensão e aplicação de conceito de alfabeto, palavra, linguagem, gramática. Classificação formal de uma linguagem de acordo com a hierarquia de Chomsky."
+            },
+            {
+              "fase": "5ª",
+              "numero": "24",
+              "codigo": "GEX616",
+              "nome": "Engenharia de software II",
+              "horas": 60,
+              "pre": "20 (GEX615)",
+              "descricao": "Análise e desenvolvimento de software utilizando métricas e conceitos de gestão de projeto. Arquitetura de software. Noções de usabilidade e critérios ergonômicos."
+            },
+            {
+              "fase": "5ª",
+              "numero": "25",
+              "codigo": "GEX607",
+              "nome": "Álgebra linear",
+              "horas": 60,
+              "pre": "19 (GEX195)",
+              "descricao": "Estudo da resolução de equações lineares utilizando operações elementares. Estudo de matrizes, determinante. Compreensão de conceitos de transformação linear, autovalor e autovetor."
+            },
+            {
+              "fase": "6ª",
+              "numero": "26",
+              "codigo": "GEX105",
+              "nome": "Redes de computadores",
+              "horas": 60,
+              "pre": "22 (GEX110)",
+              "descricao": "Compreensão das redes de computadores, conhecendo o modelo de referência OSI, a arquitetura TCP/IP e seus protocolos, equipamentos e principais aplicações."
+            },
+            {
+              "fase": "6ª",
+              "numero": "27",
+              "codigo": "GCH290",
+              "nome": "Iniciação à prática científica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Proporcionar reflexões sobre as relações existentes entre universidade, sociedade e conhecimento científico e fornecer instrumentos para iniciar o acadêmico na prática da atividade científica."
+            },
+            {
+              "fase": "6ª",
+              "numero": "28",
+              "codigo": "GEX108",
+              "nome": "Construção de compiladores",
+              "horas": 60,
+              "pre": "23 (GEX101)",
+              "descricao": "Compreender a estrutura de compiladores, o processo de compilação no reconhecimento de linguagens e a geração/otimização de código. Construir analisadores léxicos e sintáticos."
+            },
+            {
+              "fase": "6ª",
+              "numero": "29",
+              "codigo": "GCS580",
+              "nome": "Planejamento e gestão de projetos",
+              "horas": 60,
+              "pre": "24 (GEX616)",
+              "descricao": "Planejar e gerenciar projetos de software utilizando metodologias de gerenciamento de projetos adequadas."
+            },
+            {
+              "fase": "6ª",
+              "numero": "30",
+              "codigo": "GEN254",
+              "nome": "Grafos",
+              "horas": 60,
+              "pre": "08 (GEX605) e 12 (GEX608)",
+              "descricao": "Compreensão de conceitos básicos em Teoria dos Grafos. Modelagem de problemas e situações diversas com grafos. Desenvolvimento da criatividade e das habilidades formais de demonstração através de exercícios sobre grafos e aplicações."
+            },
+            {
+              "fase": "7ª",
+              "numero": "31",
+              "codigo": "GCS238",
+              "nome": "Meio ambiente, economia e sociedade",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão acerca dos principais conceitos que envolvem a Economia Política e a sustentabilidade do desenvolvimento das relações socioeconômicas e do meio ambiente."
+            },
+            {
+              "fase": "7ª",
+              "numero": "32",
+              "codigo": "GEX618",
+              "nome": "Inteligência artificial",
+              "horas": 60,
+              "pre": "04 (GEX003) e 09 (GEX055)",
+              "descricao": "Adquirir o conhecimento básico para trabalhar com as abordagens diferenciadas da Inteligência Artificial, objetivando simular comportamento inteligente através da máquina."
+            },
+            {
+              "fase": "7ª",
+              "numero": "33",
+              "codigo": "GEX617",
+              "nome": "Linguagens de programação",
+              "horas": 60,
+              "pre": "14 (GEX098)",
+              "descricao": "Entender a classificação das linguagens de programação e seu contexto histórico. Compreender os aspectos técnicos de implementação dos diferentes recursos oferecidos pelas principais linguagens. Adquirir a experiência de programar em paradigmas não usuais de programação a fins de comparação nos mais diversos contextos."
+            },
+            {
+              "fase": "7ª",
+              "numero": "34",
+              "codigo": "GEX107",
+              "nome": "Computação gráfica",
+              "horas": 60,
+              "pre": "08 (GEX605)",
+              "descricao": "Dominar os principais conceitos e técnicas da Computação Gráfica 2D e 3D."
+            },
+            {
+              "fase": "7ª",
+              "numero": "35",
+              "codigo": "GEX395",
+              "nome": "Cálculo numérico",
+              "horas": 60,
+              "pre": "04 (GEX003) e 15 (GEX392)",
+              "descricao": "Abordar a resolução não algébrica de problemas matemáticos por meio de métodos numéricos, fazendo uso de ferramentas do cálculo diferencial e integral, da álgebra linear e de equações diferenciais ordinárias."
+            },
+            {
+              "fase": "8ª",
+              "numero": "36",
+              "codigo": "GEX614",
+              "nome": "Teoria da computação",
+              "horas": 60,
+              "pre": "30 (GEN254)",
+              "descricao": "Compreensão da importância da Teoria da Computação para a prática computacional através dos conceitos de Computabilidade, Decidibilidade, Complexidade e Tratabilidade. Desenvolvimento das habilidades de argumentação matemática e formal para demonstrações em Teoria da Computação."
+            },
+            {
+              "fase": "8ª",
+              "numero": "37",
+              "codigo": "GCH292",
+              "nome": "História da fronteira sul",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreender o processo de formação da região sul do Brasil por meio da análise de aspectos históricos do contexto de povoamento, despovoamento e colonização."
+            },
+            {
+              "fase": "8ª",
+              "numero": "38",
+              "codigo": "",
+              "nome": "Optativa I",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "39",
+              "codigo": "",
+              "nome": "Optativa II",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "40",
+              "codigo": "GCS239",
+              "nome": "Direitos e cidadania",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Permitir ao estudante uma compreensão adequada acerca dos interesses de classe, das ideologias e das elaborações retórico-discursivas subjacentes à categoria cidadania."
+            },
+            {
+              "fase": "9ª",
+              "numero": "41",
+              "codigo": "",
+              "nome": "Optativa III",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "9ª",
+              "numero": "42",
+              "codigo": "",
+              "nome": "Optativa IV",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "9ª",
+              "numero": "43",
+              "codigo": "GEX657",
+              "nome": "Trabalho de conclusão de curso I",
+              "horas": 150,
+              "pre": "22 (GEX110) e 24 (GEX616) e 120 créditos (1800 horas) contabilizados",
+              "descricao": "Escrever um projeto científico na área de computação. Defender um projeto perante uma banca."
+            },
+            {
+              "fase": "10ª",
+              "numero": "44",
+              "codigo": "",
+              "nome": "Optativa V",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "10ª",
+              "numero": "45",
+              "codigo": "GEX658",
+              "nome": "Trabalho de conclusão de curso II",
+              "horas": 180,
+              "pre": "43 (GEX657)",
+              "descricao": "Executar o projeto proposto no TCC I. Desenvolver o produto proposto no TCC I. Defender o resultado obtido perante uma banca."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2010",
+      "label": "PPC 2010",
+      "current": false,
+      "ato": "PPC Nº 1/CG CCMB CH/UFFS/2010",
+      "data": "1º de novembro de 2010",
+      "ingressos": "Matriz inicial do curso",
+      "horas": 3090,
+      "complemento": "210 h de atividades complementares, além da carga dos componentes.",
+      "pdf": "/documentos/ppc/ppc-2010.pdf",
+      "arquivo": "PPC-2010-Ciencia-da-Computacao-UFFS.pdf",
+      "fonte": "https://boletim.uffs.edu.br/atos-normativos/ppc/cgccmbch/2010-0001",
+      "turnos": [
+        {
+          "id": "vespertino",
+          "nome": "Bacharelado vespertino",
+          "semestres": 8,
+          "componentes": [
+            {
+              "fase": "1ª",
+              "numero": "01",
+              "codigo": "GEX002",
+              "nome": "Introdução à informática",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos de informática. Conhecimentos de sistemas operacionais. Utilização da rede mundial de computadores. Ambientes virtuais de aprendizagem."
+            },
+            {
+              "fase": "1ª",
+              "numero": "02",
+              "codigo": "GEX001",
+              "nome": "Matemática instrumental",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar conceitos e procedimentos matemáticos para analisar dados, elaborar modelos e resolver problemas. Sintetizar, deduzir, elaborar hipóteses etc, e argumentar com clareza e coerência utilizando elementos de linguagem matemática."
+            },
+            {
+              "fase": "1ª",
+              "numero": "03",
+              "codigo": "GLA001",
+              "nome": "Leitura e produção textual I",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "1ª",
+              "numero": "04",
+              "codigo": "GEX003",
+              "nome": "Algoritmos e programação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de programação e criação de software. Desenvolvimento do raciocínio lógico para o desenvolvimento de algoritmos. Compreender como o computador executa programas. Desenvolver algoritmos utilizando os conceitos aprendidos."
+            },
+            {
+              "fase": "1ª",
+              "numero": "05",
+              "codigo": "GEN001",
+              "nome": "Circuitos digitais",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos de Eletrônica. Famílias Lógicas. Simulação de Circuitos Lógicos. Álgebra de Boole etc."
+            },
+            {
+              "fase": "1ª",
+              "numero": "06",
+              "codigo": "GEX004",
+              "nome": "Geometria analítica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Sistema de coordenadas cartesianas. Vetores no plano e no espaço. Estudo analítico de retas e planos. Distâncias. Cônicas. Superfícies quádricas."
+            },
+            {
+              "fase": "2ª",
+              "numero": "07",
+              "codigo": "GEX006",
+              "nome": "Estatística básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar ferramentas da estatística descritiva para interpretar, analisar e sintetizar dados estatísticos com vistas à compreensão de contextos diversos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "08",
+              "codigo": "GLA004",
+              "nome": "Leitura e produção textual II",
+              "horas": 60,
+              "pre": "03 (GLA001)",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "2ª",
+              "numero": "09",
+              "codigo": "GEX015",
+              "nome": "Estrutura de dados I",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Conceitos básicos de complexidade de algoritmos. Alocação dinâmica de memória. Tipos Abstratos de Dados. Listas lineares e suas generalizações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "10",
+              "codigo": "GEX016",
+              "nome": "Sistemas digitais",
+              "horas": 60,
+              "pre": "05 (GEN001)",
+              "descricao": "Compreensão de conceitos e do funcionamento de circuitos digitais utilizados em computação, através da apresentação de técnicas de projeto e simulação e implementação usando linguagens de descrição de hardware e tecnologias de prototipação."
+            },
+            {
+              "fase": "2ª",
+              "numero": "11",
+              "codigo": "GEX009",
+              "nome": "Cálculo I",
+              "horas": 90,
+              "pre": "02 (GEX001)",
+              "descricao": "Introdução as principais ferramentas do cálculo diferencial e integral de funções de uma variável, abordando suas aplicações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "12",
+              "codigo": "GEX012",
+              "nome": "Álgebra linear",
+              "horas": 30,
+              "pre": "06 (GEX004)",
+              "descricao": "Estudo da resolução de equações lineares utilizando operações elementares. Estudo de matrizes, determinante. Compreensão de conceitos de transformação linear, autovalor e autovetor."
+            },
+            {
+              "fase": "3ª",
+              "numero": "13",
+              "codigo": "GEX093",
+              "nome": "Matemática discreta",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão de fundamentos matemáticos necessários às diversas disciplinas da Ciência da Computação. Estudo de elementos matemáticos discretos em aplicações computacionais."
+            },
+            {
+              "fase": "3ª",
+              "numero": "14",
+              "codigo": "GEX092",
+              "nome": "Estrutura de dados II",
+              "horas": 60,
+              "pre": "09 (GEX015)",
+              "descricao": "Utilização de estruturas de dados avançadas para ordenação e pesquisa de informações. Construção de algoritmos para persistir dados e tratar dados persistidos. Analise e comparação de métodos de ordenação quadráticos e métodos recursivos."
+            },
+            {
+              "fase": "3ª",
+              "numero": "15",
+              "codigo": "GEX098",
+              "nome": "Programação I",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Compreensão de conceitos fundamentais do paradigma de programação orientada a objetos e suas aplicações no desenvolvimento de soluções de software."
+            },
+            {
+              "fase": "3ª",
+              "numero": "16",
+              "codigo": "GEX055",
+              "nome": "Probabilidade e estatística",
+              "horas": 60,
+              "pre": "07 (GEX006)",
+              "descricao": "Estudo de elementos estatísticos discretos necessários para alguns tópicos em Ciência da Computação, como a análise do caso médio de algoritmos e os algoritmos probabilísticos."
+            },
+            {
+              "fase": "3ª",
+              "numero": "17",
+              "codigo": "GEX033",
+              "nome": "Cálculo II",
+              "horas": 60,
+              "pre": "11 (GEX009)",
+              "descricao": "Estudo de técnicas de integração de uma função de uma variável e aplicações na resolução de problemas. Introdução às principais ferramentas do cálculo diferencial e integral de funções de várias variáveis."
+            },
+            {
+              "fase": "3ª",
+              "numero": "18",
+              "codigo": "GEX100",
+              "nome": "Organização de computadores",
+              "horas": 60,
+              "pre": "10 (GEX016)",
+              "descricao": "Conhecer os principais conceitos envolvidos na concepção da arquitetura e organização dos computadores, sabendo caracterizar e entender o funcionamento interno de um computador, dada uma certa arquitetura, reconhecendo o impacto de cada alternativa sobre fatores como desempenho e custo."
+            },
+            {
+              "fase": "4ª",
+              "numero": "19",
+              "codigo": "GEX090",
+              "nome": "Banco de dados I",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais sobre o funcionamento de banco de dados. Executar um projeto de banco de dados relacional e manipular os dados armazenados."
+            },
+            {
+              "fase": "4ª",
+              "numero": "20",
+              "codigo": "GEX099",
+              "nome": "Programação II",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Estudo e aplicação das principais técnicas utilizadas para o desenvolvimento de sistemas para a Web."
+            },
+            {
+              "fase": "4ª",
+              "numero": "21",
+              "codigo": "GEX036",
+              "nome": "Cálculo numérico",
+              "horas": 60,
+              "pre": "02 (GEX001) e 09 (GEX015)",
+              "descricao": "Abordar a resolução não algébrica de problemas matemáticos por meio de métodos numéricos, fazendo uso de ferramentas do cálculo diferencial e integral, da álgebra linear e de equações diferenciais ordinárias."
+            },
+            {
+              "fase": "4ª",
+              "numero": "22",
+              "codigo": "GCH011",
+              "nome": "Introdução ao pensamento social",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Introdução às principais noções do pensamento social moderno e à leitura de problemas da vida coletiva."
+            },
+            {
+              "fase": "4ª",
+              "numero": "23",
+              "codigo": "GEX104",
+              "nome": "Teoria da computação",
+              "horas": 60,
+              "pre": "14 (GEX092)",
+              "descricao": "Compreensão da importância da Teoria da Computação para a prática computacional através dos conceitos de Computabilidade, Decidibilidade, Complexidade e Tratabilidade. Desenvolvimento das habilidades de argumentação matemática e formal para demonstrações em Teoria da Computação."
+            },
+            {
+              "fase": "4ª",
+              "numero": "24",
+              "codigo": "GEN039",
+              "nome": "Grafos",
+              "horas": 60,
+              "pre": "14 (GEX092)",
+              "descricao": "Compreensão de conceitos básicos em Teoria dos Grafos. Modelagem de problemas e situações diversas com grafos. Desenvolvimento da criatividade e das habilidades formais de demonstração através de exercícios sobre grafos e aplicações."
+            },
+            {
+              "fase": "5ª",
+              "numero": "25",
+              "codigo": "GEX091",
+              "nome": "Banco de dados II",
+              "horas": 60,
+              "pre": "19 (GEX090)",
+              "descricao": "Estudo de como os sistemas gerenciadores de banco de dados relacionais (SGBDR) armazenam fisicamente os dados para acesso. Compreensão dos componentes dos SGBDR."
+            },
+            {
+              "fase": "5ª",
+              "numero": "26",
+              "codigo": "GEX102",
+              "nome": "Engenharia de software I",
+              "horas": 60,
+              "pre": "15 (GEX098) e 20 (GEX099)",
+              "descricao": "Compreensão do processo completo de desenvolvimento de produtos de software e os procedimentos necessários, com ênfase no planejamento e melhoria contínua."
+            },
+            {
+              "fase": "5ª",
+              "numero": "27",
+              "codigo": "GCH008",
+              "nome": "Iniciação à prática científica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Proporcionar reflexões sobre as relações existentes entre universidade, sociedade e conhecimento científico e fornecer instrumentos para iniciar o acadêmico na prática da atividade científica."
+            },
+            {
+              "fase": "5ª",
+              "numero": "28",
+              "codigo": "GEX101",
+              "nome": "Linguagens formais e autômatos",
+              "horas": 60,
+              "pre": "23 (GEX104)",
+              "descricao": "Compreensão e aplicação de conceito de alfabeto, palavra, linguagem, gramática. Classificação formal de uma linguagem de acordo com a hierarquia de Chomsky."
+            },
+            {
+              "fase": "5ª",
+              "numero": "29",
+              "codigo": "GCS010",
+              "nome": "Direitos e cidadania",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Permitir ao estudante uma compreensão adequada acerca dos interesses de classe, das ideologias e das elaborações retórico-discursivas subjacentes à categoria cidadania."
+            },
+            {
+              "fase": "5ª",
+              "numero": "30",
+              "codigo": "GEX110",
+              "nome": "Sistemas operacionais",
+              "horas": 60,
+              "pre": "18 (GEX100)",
+              "descricao": "Estudo e análise da estrutura, funcionalidades, os tipos e a evolução dos sistemas operacionais."
+            },
+            {
+              "fase": "6ª",
+              "numero": "31",
+              "codigo": "GCH029",
+              "nome": "História da fronteira sul",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreender o processo de formação da região sul do Brasil por meio da análise de aspectos históricos do contexto de povoamento, despovoamento e colonização."
+            },
+            {
+              "fase": "6ª",
+              "numero": "32",
+              "codigo": "GEX103",
+              "nome": "Engenharia de software II",
+              "horas": 60,
+              "pre": "26 (GEX102)",
+              "descricao": "Análise e desenvolvimento de software utilizando métricas e conceitos de gestão de projeto. Arquitetura de software. Noções de usabilidade e critérios ergonômicos."
+            },
+            {
+              "fase": "6ª",
+              "numero": "33",
+              "codigo": "GEX105",
+              "nome": "Redes de computadores",
+              "horas": 60,
+              "pre": "30 (GEX110)",
+              "descricao": "Compreensão das redes de computadores, conhecendo o modelo de referência OSI, a arquitetura TCP/IP e seus protocolos, equipamentos e principais aplicações."
+            },
+            {
+              "fase": "6ª",
+              "numero": "34",
+              "codigo": "GEX107",
+              "nome": "Computação gráfica",
+              "horas": 60,
+              "pre": "06 (GEX004) e 12 (GEX012)",
+              "descricao": "Dominar os principais conceitos e técnicas da Computação Gráfica 2D e 3D."
+            },
+            {
+              "fase": "6ª",
+              "numero": "35",
+              "codigo": "GCS107",
+              "nome": "Planejamento e gestão de projetos",
+              "horas": 60,
+              "pre": "26 (GEX102)",
+              "descricao": "Planejar e gerenciar projetos de software utilizando metodologias de gerenciamento de projetos adequadas."
+            },
+            {
+              "fase": "6ª",
+              "numero": "36",
+              "codigo": "GEX108",
+              "nome": "Construção de compiladores",
+              "horas": 60,
+              "pre": "23 (GEX104)",
+              "descricao": "Compreender a estrutura de compiladores, o processo de compilação no reconhecimento de linguagens e a geração/otimização de código. Construir analisadores léxicos e sintáticos."
+            },
+            {
+              "fase": "7ª",
+              "numero": "37",
+              "codigo": "GCH012",
+              "nome": "Fundamentos da crítica social",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Estudo de conceitos fundamentais da crítica social e de sua aplicação à compreensão da sociedade contemporânea."
+            },
+            {
+              "fase": "7ª",
+              "numero": "38",
+              "codigo": "GEX109",
+              "nome": "Inteligência artificial",
+              "horas": 60,
+              "pre": "24 (GEN039)",
+              "descricao": "Adquirir o conhecimento básico para trabalhar com as abordagens diferenciadas da Inteligência Artificial, objetivando simular comportamento inteligente através da máquina."
+            },
+            {
+              "fase": "7ª",
+              "numero": "39",
+              "codigo": "",
+              "nome": "Optativa I",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "40",
+              "codigo": "",
+              "nome": "Optativa II",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "7ª",
+              "numero": "41",
+              "codigo": "GEX106",
+              "nome": "Computação distribuída",
+              "horas": 60,
+              "pre": "33 (GEX105)",
+              "descricao": "Estudo de sistemas computacionais distribuídos, de sua comunicação e dos problemas de coordenação entre máquinas."
+            },
+            {
+              "fase": "7ª",
+              "numero": "42",
+              "codigo": "GEX119",
+              "nome": "Trabalho de conclusão de curso I",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Escrever um projeto científico na área de computação. Defender um projeto perante uma banca."
+            },
+            {
+              "fase": "8ª",
+              "numero": "43",
+              "codigo": "GCS011",
+              "nome": "Meio ambiente, economia e sociedade",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão acerca dos principais conceitos que envolvem a Economia Política e a sustentabilidade do desenvolvimento das relações socioeconômicas e do meio ambiente."
+            },
+            {
+              "fase": "8ª",
+              "numero": "44",
+              "codigo": "",
+              "nome": "Optativa III",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "45",
+              "codigo": "",
+              "nome": "Optativa IV",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "46",
+              "codigo": "GEX112",
+              "nome": "Segurança e auditoria de sistemas",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Conceitos de segurança da informação e de auditoria de sistemas, com ênfase em ameaças, controles e boas práticas."
+            },
+            {
+              "fase": "8ª",
+              "numero": "47",
+              "codigo": "GEX120",
+              "nome": "Trabalho de conclusão de curso II",
+              "horas": 120,
+              "pre": "42 (GEX119)",
+              "descricao": "Executar o projeto proposto no TCC I. Desenvolver o produto proposto no TCC I. Defender o resultado obtido perante uma banca."
+            }
+          ]
+        },
+        {
+          "id": "noturno",
+          "nome": "Bacharelado noturno",
+          "semestres": 10,
+          "componentes": [
+            {
+              "fase": "1ª",
+              "numero": "01",
+              "codigo": "GEX002",
+              "nome": "Introdução à informática",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos de informática. Conhecimentos de sistemas operacionais. Utilização da rede mundial de computadores. Ambientes virtuais de aprendizagem."
+            },
+            {
+              "fase": "1ª",
+              "numero": "02",
+              "codigo": "GEX001",
+              "nome": "Matemática instrumental",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar conceitos e procedimentos matemáticos para analisar dados, elaborar modelos e resolver problemas. Sintetizar, deduzir, elaborar hipóteses etc, e argumentar com clareza e coerência utilizando elementos de linguagem matemática."
+            },
+            {
+              "fase": "1ª",
+              "numero": "03",
+              "codigo": "GLA001",
+              "nome": "Leitura e produção textual I",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "1ª",
+              "numero": "04",
+              "codigo": "GEX003",
+              "nome": "Algoritmos e programação",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais de programação e criação de software. Desenvolvimento do raciocínio lógico para o desenvolvimento de algoritmos. Compreender como o computador executa programas. Desenvolver algoritmos utilizando os conceitos aprendidos."
+            },
+            {
+              "fase": "1ª",
+              "numero": "05",
+              "codigo": "GEN001",
+              "nome": "Circuitos digitais",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Fundamentos de Eletrônica. Famílias Lógicas. Simulação de Circuitos Lógicos. Álgebra de Boole etc."
+            },
+            {
+              "fase": "2ª",
+              "numero": "06",
+              "codigo": "GEX006",
+              "nome": "Estatística básica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Utilizar ferramentas da estatística descritiva para interpretar, analisar e sintetizar dados estatísticos com vistas à compreensão de contextos diversos."
+            },
+            {
+              "fase": "2ª",
+              "numero": "07",
+              "codigo": "GLA004",
+              "nome": "Leitura e produção textual II",
+              "horas": 60,
+              "pre": "03 (GLA001)",
+              "descricao": "Desenvolvimento da competência textual-discursiva de modo a fomentar a habilidade de leitura e produção de textos orais e escritos na esfera acadêmica."
+            },
+            {
+              "fase": "2ª",
+              "numero": "08",
+              "codigo": "GEX015",
+              "nome": "Estrutura de dados I",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Conceitos básicos de complexidade de algoritmos. Alocação dinâmica de memória. Tipos Abstratos de Dados. Listas lineares e suas generalizações."
+            },
+            {
+              "fase": "2ª",
+              "numero": "09",
+              "codigo": "GEX016",
+              "nome": "Sistemas digitais",
+              "horas": 60,
+              "pre": "05 (GEN001)",
+              "descricao": "Compreensão de conceitos e do funcionamento de circuitos digitais utilizados em computação, através da apresentação de técnicas de projeto e simulação e implementação usando linguagens de descrição de hardware e tecnologias de prototipação."
+            },
+            {
+              "fase": "2ª",
+              "numero": "10",
+              "codigo": "GEX004",
+              "nome": "Geometria analítica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Sistema de coordenadas cartesianas. Vetores no plano e no espaço. Estudo analítico de retas e planos. Distâncias. Cônicas. Superfícies quádricas."
+            },
+            {
+              "fase": "3ª",
+              "numero": "11",
+              "codigo": "GEX093",
+              "nome": "Matemática discreta",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão de fundamentos matemáticos necessários às diversas disciplinas da Ciência da Computação. Estudo de elementos matemáticos discretos em aplicações computacionais."
+            },
+            {
+              "fase": "3ª",
+              "numero": "12",
+              "codigo": "GEX092",
+              "nome": "Estrutura de dados II",
+              "horas": 60,
+              "pre": "08 (GEX015)",
+              "descricao": "Utilização de estruturas de dados avançadas para ordenação e pesquisa de informações. Construção de algoritmos para persistir dados e tratar dados persistidos. Analise e comparação de métodos de ordenação quadráticos e métodos recursivos."
+            },
+            {
+              "fase": "3ª",
+              "numero": "13",
+              "codigo": "GEX098",
+              "nome": "Programação I",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Compreensão de conceitos fundamentais do paradigma de programação orientada a objetos e suas aplicações no desenvolvimento de soluções de software."
+            },
+            {
+              "fase": "3ª",
+              "numero": "14",
+              "codigo": "GEX012",
+              "nome": "Álgebra linear",
+              "horas": 30,
+              "pre": "10 (GEX004)",
+              "descricao": "Estudo da resolução de equações lineares utilizando operações elementares. Estudo de matrizes, determinante. Compreensão de conceitos de transformação linear, autovalor e autovetor."
+            },
+            {
+              "fase": "3ª",
+              "numero": "15",
+              "codigo": "GEX009",
+              "nome": "Cálculo I",
+              "horas": 90,
+              "pre": "02 (GEX001)",
+              "descricao": "Introdução as principais ferramentas do cálculo diferencial e integral de funções de uma variável, abordando suas aplicações."
+            },
+            {
+              "fase": "4ª",
+              "numero": "16",
+              "codigo": "GEX090",
+              "nome": "Banco de dados I",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Noções iniciais sobre o funcionamento de banco de dados. Executar um projeto de banco de dados relacional e manipular os dados armazenados."
+            },
+            {
+              "fase": "4ª",
+              "numero": "17",
+              "codigo": "GEX099",
+              "nome": "Programação II",
+              "horas": 60,
+              "pre": "04 (GEX003)",
+              "descricao": "Estudo e aplicação das principais técnicas utilizadas para o desenvolvimento de sistemas para a Web."
+            },
+            {
+              "fase": "4ª",
+              "numero": "18",
+              "codigo": "GEX100",
+              "nome": "Organização de computadores",
+              "horas": 60,
+              "pre": "09 (GEX016)",
+              "descricao": "Conhecer os principais conceitos envolvidos na concepção da arquitetura e organização dos computadores, sabendo caracterizar e entender o funcionamento interno de um computador, dada uma certa arquitetura, reconhecendo o impacto de cada alternativa sobre fatores como desempenho e custo."
+            },
+            {
+              "fase": "4ª",
+              "numero": "19",
+              "codigo": "GEX055",
+              "nome": "Probabilidade e estatística",
+              "horas": 60,
+              "pre": "06 (GEX006)",
+              "descricao": "Estudo de elementos estatísticos discretos necessários para alguns tópicos em Ciência da Computação, como a análise do caso médio de algoritmos e os algoritmos probabilísticos."
+            },
+            {
+              "fase": "4ª",
+              "numero": "20",
+              "codigo": "GEX033",
+              "nome": "Cálculo II",
+              "horas": 60,
+              "pre": "15 (GEX009)",
+              "descricao": "Estudo de técnicas de integração de uma função de uma variável e aplicações na resolução de problemas. Introdução às principais ferramentas do cálculo diferencial e integral de funções de várias variáveis."
+            },
+            {
+              "fase": "5ª",
+              "numero": "21",
+              "codigo": "GEX091",
+              "nome": "Banco de dados II",
+              "horas": 60,
+              "pre": "16 (GEX090)",
+              "descricao": "Estudo de como os sistemas gerenciadores de banco de dados relacionais (SGBDR) armazenam fisicamente os dados para acesso. Compreensão dos componentes dos SGBDR."
+            },
+            {
+              "fase": "5ª",
+              "numero": "22",
+              "codigo": "GEX102",
+              "nome": "Engenharia de software I",
+              "horas": 60,
+              "pre": "13 (GEX098) e 17 (GEX099)",
+              "descricao": "Compreensão do processo completo de desenvolvimento de produtos de software e os procedimentos necessários, com ênfase no planejamento e melhoria contínua."
+            },
+            {
+              "fase": "5ª",
+              "numero": "23",
+              "codigo": "GCH008",
+              "nome": "Iniciação à prática científica",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Proporcionar reflexões sobre as relações existentes entre universidade, sociedade e conhecimento científico e fornecer instrumentos para iniciar o acadêmico na prática da atividade científica."
+            },
+            {
+              "fase": "5ª",
+              "numero": "24",
+              "codigo": "GEX104",
+              "nome": "Teoria da computação",
+              "horas": 60,
+              "pre": "12 (GEX092)",
+              "descricao": "Compreensão da importância da Teoria da Computação para a prática computacional através dos conceitos de Computabilidade, Decidibilidade, Complexidade e Tratabilidade. Desenvolvimento das habilidades de argumentação matemática e formal para demonstrações em Teoria da Computação."
+            },
+            {
+              "fase": "5ª",
+              "numero": "25",
+              "codigo": "GEN039",
+              "nome": "Grafos",
+              "horas": 60,
+              "pre": "12 (GEX092)",
+              "descricao": "Compreensão de conceitos básicos em Teoria dos Grafos. Modelagem de problemas e situações diversas com grafos. Desenvolvimento da criatividade e das habilidades formais de demonstração através de exercícios sobre grafos e aplicações."
+            },
+            {
+              "fase": "6ª",
+              "numero": "26",
+              "codigo": "GCH029",
+              "nome": "História da fronteira sul",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreender o processo de formação da região sul do Brasil por meio da análise de aspectos históricos do contexto de povoamento, despovoamento e colonização."
+            },
+            {
+              "fase": "6ª",
+              "numero": "27",
+              "codigo": "GEX103",
+              "nome": "Engenharia de software II",
+              "horas": 60,
+              "pre": "22 (GEX102)",
+              "descricao": "Análise e desenvolvimento de software utilizando métricas e conceitos de gestão de projeto. Arquitetura de software. Noções de usabilidade e critérios ergonômicos."
+            },
+            {
+              "fase": "6ª",
+              "numero": "28",
+              "codigo": "GEX101",
+              "nome": "Linguagens formais e autômatos",
+              "horas": 60,
+              "pre": "24 (GEX104)",
+              "descricao": "Compreensão e aplicação de conceito de alfabeto, palavra, linguagem, gramática. Classificação formal de uma linguagem de acordo com a hierarquia de Chomsky."
+            },
+            {
+              "fase": "6ª",
+              "numero": "29",
+              "codigo": "GCS010",
+              "nome": "Direitos e cidadania",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Permitir ao estudante uma compreensão adequada acerca dos interesses de classe, das ideologias e das elaborações retórico-discursivas subjacentes à categoria cidadania."
+            },
+            {
+              "fase": "6ª",
+              "numero": "30",
+              "codigo": "GEX036",
+              "nome": "Cálculo numérico",
+              "horas": 60,
+              "pre": "02 (GEX001) e 08 (GEX015)",
+              "descricao": "Abordar a resolução não algébrica de problemas matemáticos por meio de métodos numéricos, fazendo uso de ferramentas do cálculo diferencial e integral, da álgebra linear e de equações diferenciais ordinárias."
+            },
+            {
+              "fase": "7ª",
+              "numero": "31",
+              "codigo": "GCH012",
+              "nome": "Fundamentos da crítica social",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Estudo de conceitos fundamentais da crítica social e de sua aplicação à compreensão da sociedade contemporânea."
+            },
+            {
+              "fase": "7ª",
+              "numero": "32",
+              "codigo": "GEX109",
+              "nome": "Inteligência artificial",
+              "horas": 60,
+              "pre": "25 (GEN039)",
+              "descricao": "Adquirir o conhecimento básico para trabalhar com as abordagens diferenciadas da Inteligência Artificial, objetivando simular comportamento inteligente através da máquina."
+            },
+            {
+              "fase": "7ª",
+              "numero": "33",
+              "codigo": "GEX108",
+              "nome": "Construção de compiladores",
+              "horas": 60,
+              "pre": "24 (GEX104)",
+              "descricao": "Compreender a estrutura de compiladores, o processo de compilação no reconhecimento de linguagens e a geração/otimização de código. Construir analisadores léxicos e sintáticos."
+            },
+            {
+              "fase": "7ª",
+              "numero": "34",
+              "codigo": "GEX107",
+              "nome": "Computação gráfica",
+              "horas": 60,
+              "pre": "10 (GEX004) e 14 (GEX012)",
+              "descricao": "Dominar os principais conceitos e técnicas da Computação Gráfica 2D e 3D."
+            },
+            {
+              "fase": "7ª",
+              "numero": "35",
+              "codigo": "GEX110",
+              "nome": "Sistemas operacionais",
+              "horas": 60,
+              "pre": "18 (GEX100)",
+              "descricao": "Estudo e análise da estrutura, funcionalidades, os tipos e a evolução dos sistemas operacionais."
+            },
+            {
+              "fase": "8ª",
+              "numero": "36",
+              "codigo": "GCS011",
+              "nome": "Meio ambiente, economia e sociedade",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Compreensão acerca dos principais conceitos que envolvem a Economia Política e a sustentabilidade do desenvolvimento das relações socioeconômicas e do meio ambiente."
+            },
+            {
+              "fase": "8ª",
+              "numero": "37",
+              "codigo": "GEX105",
+              "nome": "Redes de computadores",
+              "horas": 60,
+              "pre": "35 (GEX110)",
+              "descricao": "Compreensão das redes de computadores, conhecendo o modelo de referência OSI, a arquitetura TCP/IP e seus protocolos, equipamentos e principais aplicações."
+            },
+            {
+              "fase": "8ª",
+              "numero": "38",
+              "codigo": "GCS107",
+              "nome": "Planejamento e gestão de projetos",
+              "horas": 60,
+              "pre": "22 (GEX102)",
+              "descricao": "Planejar e gerenciar projetos de software utilizando metodologias de gerenciamento de projetos adequadas."
+            },
+            {
+              "fase": "8ª",
+              "numero": "39",
+              "codigo": "",
+              "nome": "Optativa I",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "8ª",
+              "numero": "40",
+              "codigo": "GCH011",
+              "nome": "Introdução ao pensamento social",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Introdução às principais noções do pensamento social moderno e à leitura de problemas da vida coletiva."
+            },
+            {
+              "fase": "9ª",
+              "numero": "41",
+              "codigo": "GEX106",
+              "nome": "Computação distribuída",
+              "horas": 60,
+              "pre": "37 (GEX105)",
+              "descricao": "Estudo de sistemas computacionais distribuídos, de sua comunicação e dos problemas de coordenação entre máquinas."
+            },
+            {
+              "fase": "9ª",
+              "numero": "42",
+              "codigo": "GEX112",
+              "nome": "Segurança e auditoria de sistemas",
+              "horas": 60,
+              "pre": "",
+              "descricao": "Conceitos de segurança da informação e de auditoria de sistemas, com ênfase em ameaças, controles e boas práticas."
+            },
+            {
+              "fase": "9ª",
+              "numero": "43",
+              "codigo": "",
+              "nome": "Optativa II",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "9ª",
+              "numero": "44",
+              "codigo": "GEX119",
+              "nome": "Trabalho de conclusão de curso I",
+              "horas": 60,
+              "pre": "23 (GCH008) e 130 créditos (1950 horas) contabilizados",
+              "descricao": "Escrever um projeto científico na área de computação. Defender um projeto perante uma banca."
+            },
+            {
+              "fase": "10ª",
+              "numero": "45",
+              "codigo": "",
+              "nome": "Optativa III",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "10ª",
+              "numero": "46",
+              "codigo": "",
+              "nome": "Optativa IV",
+              "horas": 60,
+              "pre": ""
+            },
+            {
+              "fase": "10ª",
+              "numero": "47",
+              "codigo": "GEX120",
+              "nome": "Trabalho de conclusão de curso II",
+              "horas": 120,
+              "pre": "44 (GEX119)",
+              "descricao": "Executar o projeto proposto no TCC I. Desenvolver o produto proposto no TCC I. Defender o resultado obtido perante uma banca."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

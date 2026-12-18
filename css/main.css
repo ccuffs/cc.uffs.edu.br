@@ -1031,6 +1031,93 @@ div[role="main"] {
     filter: invert(81%) sepia(65%) saturate(3230%) hue-rotate(353deg) brightness(109%) contrast(103%);
 }
 
+.grade-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0 0 0.9rem;
+}
+
+.grade-choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    border: 1px solid #71C9B8;
+    background: transparent;
+    color: inherit;
+    border-radius: 999px;
+    padding: 0.45rem 0.9rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+.grade-choice.is-active {
+    background: #71C9B8;
+    color: #1d1d1d;
+}
+
+.grade-choice-icon {
+    width: 1.35rem;
+    height: 1.35rem;
+}
+
+.grade-choice-meta {
+    font-weight: 400;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.grade-badge {
+    display: inline-block;
+    margin-left: 0.35rem;
+    background: #FCAE17;
+    color: #1d1d1d;
+    border-radius: 999px;
+    padding: 0.12rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    vertical-align: middle;
+}
+
+.grade-choice.is-active .grade-badge {
+    background: #1d1d1d;
+    color: #FCAE17;
+}
+
+#grade-app .grade-panel {
+    display: none;
+}
+
+#grade-app .grade-panel[data-default] {
+    display: block;
+}
+
+#grade-app.is-ready .grade-panel {
+    display: none;
+}
+
+#grade-app.is-ready .grade-panel.is-visible {
+    display: block;
+}
+
+.grade-desc {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.92rem;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.grade-source {
+    margin-left: 0.8rem;
+}
+
+.grade-pdfs {
+    margin: 0.2rem 0 1.5rem;
+}
+
 /*
  * Listas
  */
