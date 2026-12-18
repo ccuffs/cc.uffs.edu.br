@@ -1,0 +1,124 @@
+---
+layout: hero
+title: "Egressos"
+permalink: /egressos/
+---
+
+<div class="row align-items-center pt-2 pt-lg-5 mb-4">
+    <div class="col-md-8">
+        <h2>Lista de Egressos</h2>
+        <p class="lead">Lista de {{ site.data.egressos | size }} discentes formados até 12/05/2025 no curso.</p>
+    </div>
+</div>
+
+<div class="form-group">
+    <label for="egressos-busca">Buscar por nome</label>
+    <input id="egressos-busca" class="form-control" type="search" placeholder="Digite um nome" autocomplete="off">
+</div>
+
+{% assign alphabet = "A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z" | split: "," %}
+{% assign present = "" %}
+{% for name in site.data.egressos %}
+    {% assign initial = name | slice: 0, 1 | upcase %}
+    {% unless present contains initial %}
+        {% assign present = present | append: initial %}
+    {% endunless %}
+{% endfor %}
+
+<nav class="egressos-indice sticky-top d-flex flex-wrap py-2 mb-4{% unless site.dark %} bg-white{% endunless %}" aria-label="Índice alfabético"{% if site.dark %} style="background-color: #303030;"{% endif %}>
+    {% for letter in alphabet %}
+        {% if present contains letter %}
+            <a class="btn btn-sm m-1 {% if site.dark %}btn-outline-light{% else %}btn-outline-secondary{% endif %}" data-letter="{{ letter }}" href="#egressos-{{ letter }}">{{ letter }}</a>
+        {% endif %}
+    {% endfor %}
+</nav>
+
+<p id="egressos-vazio" class="d-none">Nenhum egresso encontrado.</p>
+
+{% assign current = "" %}
+{% for name in site.data.egressos %}
+    {% assign initial = name | slice: 0, 1 | upcase %}
+    {% if initial != current %}
+        {% unless forloop.first %}
+            </div>
+        </section>
+        {% endunless %}
+        <section id="egressos-{{ initial }}" class="egressos-grupo mb-4" data-letter="{{ initial }}">
+            <h2>{{ initial }}</h2>
+            <hr>
+            <div class="row">
+        {% assign current = initial %}
+    {% endif %}
+            <div class="col-6 col-md-4 col-lg-3 mb-2 egresso-item" data-nome="{{ name }}">
+                {{ name }}
+            </div>
+    {% if forloop.last %}
+            </div>
+        </section>
+    {% endif %}
+{% endfor %}
+
+<script>
+(function () {
+    var input = document.getElementById("egressos-busca");
+    var empty = document.getElementById("egressos-vazio");
+    if (!input) {
+        return;
+    }
+
+    function fold(value) {
+        return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+
+    input.addEventListener("input", function () {
+        var query = fold(input.value.trim());
+        var visible = 0;
+        var items = document.querySelectorAll(".egresso-item");
+        var i;
+        for (i = 0; i < items.length; i++) {
+            var item = items[i];
+            var nome = item.getAttribute("data-nome") || item.textContent;
+            var match = query === "" || fold(nome).indexOf(query) !== -1;
+            item.style.display = match ? "" : "none";
+            if (match) {
+                visible += 1;
+            }
+        }
+
+        var groups = document.querySelectorAll(".egressos-grupo");
+        var visibleLetters = {};
+        var g;
+        for (g = 0; g < groups.length; g++) {
+            var group = groups[g];
+            var groupItems = group.querySelectorAll(".egresso-item");
+            var groupVisible = false;
+            var j;
+            for (j = 0; j < groupItems.length; j++) {
+                if (groupItems[j].style.display !== "none") {
+                    groupVisible = true;
+                    break;
+                }
+            }
+            group.style.display = groupVisible ? "" : "none";
+            if (groupVisible) {
+                visibleLetters[group.getAttribute("data-letter")] = true;
+            }
+        }
+
+        var links = document.querySelectorAll(".egressos-indice [data-letter]");
+        var k;
+        for (k = 0; k < links.length; k++) {
+            var letter = links[k].getAttribute("data-letter");
+            links[k].style.display = visibleLetters[letter] ? "" : "none";
+        }
+
+        if (empty) {
+            if (visible === 0) {
+                empty.classList.remove("d-none");
+            } else {
+                empty.classList.add("d-none");
+            }
+        }
+    });
+})();
+</script>
