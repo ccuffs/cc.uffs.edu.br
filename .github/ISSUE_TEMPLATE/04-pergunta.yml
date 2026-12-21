@@ -1,0 +1,47 @@
+name: Pergunta
+description: Tire uma dúvida sobre o site ou sobre como contribuir
+title: ""
+labels:
+  - pergunta
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este formulário para dúvidas sobre o site, o repositório ou o processo de contribuição.
+
+        Antes de enviar, consulte o [README](https://github.com/ccuffs/cc.uffs.edu.br/blob/master/README.md), o [guia de contribuição](https://github.com/ccuffs/cc.uffs.edu.br/blob/master/CONTRIBUTING.md) e as [issues](https://github.com/ccuffs/cc.uffs.edu.br/issues).
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Qual é a sua dúvida?
+      description: Descreva a pergunta com o máximo de contexto possível.
+      placeholder: Ex. Como faço para publicar uma notícia no site?
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: O que você já tentou?
+      description: Informe páginas, arquivos ou passos que você já consultou.
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Contexto adicional
+      description: Adicione prints, links ou qualquer outro detalhe útil.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmações
+      options:
+        - label: Consultei o README, o guia de contribuição e as issues existentes.
+          required: true
+        - label: Li e concordo em seguir o [código de conduta](https://github.com/ccuffs/cc.uffs.edu.br/blob/master/CODE-OF-CONDUCT.md).
+          required: true

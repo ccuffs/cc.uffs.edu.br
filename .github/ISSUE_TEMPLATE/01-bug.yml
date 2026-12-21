@@ -1,0 +1,107 @@
+name: Reporte de bug/problema
+description: Crie um reporte para nos ajudar a melhorar o site
+title: ""
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar um problema no site do curso.
+
+        Antes de enviar:
+        - Confira se o problema ainda acontece em [cc.uffs.edu.br](https://cc.uffs.edu.br)
+        - Busque nas [issues](https://github.com/ccuffs/cc.uffs.edu.br/issues) para ver se o bug já foi reportado
+        - Use um título claro, evitando textos genéricos como "Falha no sistema"
+
+        Falhas de segurança **não** devem ser abertas aqui. Envie o relato por e-mail para [computacao.ch@uffs.edu.br](mailto:computacao.ch@uffs.edu.br).
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descreva o bug/problema
+      description: Uma descrição clara e concisa do que é o erro.
+      placeholder: Ex. Ao abrir a página de pessoas, a lista de professores não carrega.
+    validations:
+      required: true
+
+  - type: input
+    id: page-url
+    attributes:
+      label: URL da página
+      description: Informe o endereço da página onde o problema acontece.
+      placeholder: https://cc.uffs.edu.br/pessoas/
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduzir
+      description: Etapas para reproduzir o problema.
+      value: |
+        1. Vá para '...'
+        2. Clique em '....'
+        3. Role para baixo até '....'
+        4. Ver erro
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+      description: Uma descrição clara e concisa do que você esperava que acontecesse.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Capturas de tela
+      description: Se aplicável, adicione capturas de tela (screenshots) ou um gif para ajudar a explicar o problema.
+    validations:
+      required: false
+
+  - type: textarea
+    id: desktop
+    attributes:
+      label: Desktop
+      description: Preencha as informações do computador em que o problema ocorreu.
+      value: |
+        - Sistema operacional: [por exemplo Windows]
+        - Navegador: [por exemplo Chrome, Firefox]
+        - Versão: [por exemplo 11]
+    validations:
+      required: false
+
+  - type: textarea
+    id: smartphone
+    attributes:
+      label: Smartphone
+      description: Preencha as informações do celular em que o problema ocorreu, se for o caso.
+      value: |
+        - Dispositivo: [por exemplo Motorola Moto Z Play]
+        - Sistema operacional: [por exemplo Android 8.0]
+        - Navegador: [por exemplo Chrome]
+        - Versão: [por exemplo 11]
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Contexto adicional
+      description: Adicione qualquer outro contexto sobre o problema aqui.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmações
+      options:
+        - label: Busquei nas issues existentes e este problema ainda não foi reportado.
+          required: true
+        - label: Li e concordo em seguir o [código de conduta](https://github.com/ccuffs/cc.uffs.edu.br/blob/master/CODE-OF-CONDUCT.md).
+          required: true

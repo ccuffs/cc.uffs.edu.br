@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Falha de segurança
+    url: mailto:computacao.ch@uffs.edu.br
+    about: Não abra uma issue pública. Envie o relato por e-mail para a Coordenação do Curso (computacao.ch@uffs.edu.br).
