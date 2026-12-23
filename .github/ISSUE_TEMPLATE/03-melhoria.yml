@@ -1,0 +1,59 @@
+name: Solicitação de melhoria
+description: Sugira uma ideia ou funcionalidade para o site
+title: ""
+labels:
+  - melhoria
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este formulário para sugerir uma melhoria de layout, uma funcionalidade nova ou um ajuste na estrutura do site.
+
+        Antes de enviar:
+        - Verifique se a ideia já está no [roadmap](https://github.com/ccuffs/cc.uffs.edu.br/blob/master/ROADMAP.md)
+        - Busque nas [issues](https://github.com/ccuffs/cc.uffs.edu.br/issues) para ver se o pedido já existe
+        - Explique o problema que a ideia resolve e por que ela vale o tempo de implementação
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Sua solicitação de funcionalidade está relacionada a um problema? Por favor descreva.
+      description: Uma descrição clara e concisa de qual é o problema.
+      placeholder: Ex. Fico sempre frustrado quando não encontro as datas do calendário acadêmico no site.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Descreva a solução que você deseja
+      description: Uma descrição clara e concisa do que você deseja que aconteça.
+      placeholder: Ex. Criar uma aba de calendário no site, com eventos que possam ser adicionados em arquivos do Jekyll.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Descreva as alternativas que você considerou
+      description: Uma descrição clara e concisa de qualquer solução ou recurso alternativo que você tenha considerado.
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Contexto adicional
+      description: Adicione qualquer outro contexto ou screenshot sobre a sua solicitação de funcionalidade.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmações
+      options:
+        - label: Busquei nas issues existentes e esta melhoria ainda não foi pedida.
+          required: true
+        - label: Li e concordo em seguir o [código de conduta](https://github.com/ccuffs/cc.uffs.edu.br/blob/master/CODE-OF-CONDUCT.md).
+          required: true

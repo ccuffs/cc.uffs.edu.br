@@ -4,7 +4,7 @@ Que bom que você resolveu contribuir conosco, obrigado :heart:! Neste guia vamo
 
 ## Como contribuir
 
-Existem diversas formas de contribuir com o projeto:
+Ao abrir uma issue, escolha um dos templates disponíveis em [issues/new/choose](https://github.com/ccuffs/cc.uffs.edu.br/issues/new/choose). Existem diversas formas de contribuir com o projeto:
 
 - [Reportando bugs](#reportando-bugs)
 - [Indicando melhorias](#indicando-melhorias)
@@ -25,7 +25,8 @@ de enviar seu bug é importante fazer as seguintes verificações:
    issues.
 
 Se o bug realmente não foi resolvido ou acolhido então está na hora de
-[criar uma nova issue](https://github.com/ccuffs/cc.uffs.edu.br/issues/new). No
+[criar uma nova issue](https://github.com/ccuffs/cc.uffs.edu.br/issues/new/choose)
+usando o template **Reporte de bug/problema**. No
 título da issue tente resumir da melhor forma o problema evitando títulos
 genéricos como *"Falha no sistema"* ou *"Problemas na instalação"*.
 
@@ -64,9 +65,9 @@ algum recurso ou qualquer outra coisa relacionada, siga estes passos:
       nossas prioridades?
 
 Tendo passado pelo crivo de todos estes questionamentos basta
-[criar uma nova issue](https://github.com/ccuffs/cc.uffs.edu.br/issues/new)
-descrevendo as melhorias e usando o label **feature** ou **melhoria**, se esta
-opção estiver disponível.
+[criar uma nova issue](https://github.com/ccuffs/cc.uffs.edu.br/issues/new/choose)
+usando o template **Solicitação de melhoria** ou **Conteúdo desatualizado**
+e o label **melhoria**, se esta opção estiver disponível.
 
 ### Pedindo funcionalidades
 
@@ -79,7 +80,7 @@ apenas se:
 2. O recurso resolve um problema real validado por pessoas que estão em contato
    direto com a utilização do projeto.
 
-Para criar seu pedido de funcionalidade [criar uma nova issue](https://github.com/ccuffs/cc.uffs.edu.br/issues/new) usando o label **feature**, se você puder adicionar labels.
+Para criar seu pedido de funcionalidade [criar uma nova issue](https://github.com/ccuffs/cc.uffs.edu.br/issues/new/choose) usando o template **Solicitação de melhoria** e o label **melhoria**, se você puder adicionar labels.
 
 ### Discutindo as issues
 
@@ -108,7 +109,7 @@ um branch diferente de master implementando suas soluções. Para saber mais sob
 pull requests e como eles funcionam, veja
 [este link](https://help.github.com/articles/about-pull-requests/).
 
-Antes de abrir seu PR (pull request) certique-se que:
+Ao abrir o PR, preencha o template padrão do repositório. Antes de abrir seu PR (pull request) certique-se que:
 
 - O código realmente resolve um problema real (de preferência baseado em alguma
   issue levantada);

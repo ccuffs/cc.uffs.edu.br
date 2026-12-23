@@ -1,0 +1,92 @@
+name: Conteúdo desatualizado
+description: Informe uma informação errada, antiga ou faltando no site
+title: ""
+labels:
+  - melhoria
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este formulário quando o site estiver com conteúdo desatualizado, como grade curricular, lista de pessoas, monitoria, notícias ou FAQ.
+
+        Antes de enviar, busque nas [issues](https://github.com/ccuffs/cc.uffs.edu.br/issues) para ver se o pedido já existe.
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Seção do site
+      description: Em qual parte do site está o conteúdo desatualizado?
+      options:
+        - Página inicial
+        - Apresentação / Sobre
+        - Grade curricular
+        - Infraestrutura
+        - Pessoas
+        - Egressos
+        - Horários
+        - Centro Acadêmico (CA)
+        - Atlética (AAACC)
+        - Notícias
+        - Postagens
+        - FAQ
+        - Ensino / Monitoria
+        - Ensino / Grupos de estudo
+        - Pesquisa
+        - Extensão
+        - Empreendedorismo
+        - Outra página
+    validations:
+      required: true
+
+  - type: input
+    id: page-url
+    attributes:
+      label: URL da página
+      description: Informe o endereço da página com o conteúdo desatualizado.
+      placeholder: https://cc.uffs.edu.br/grade/
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: O que está errado ou faltando
+      description: Descreva o conteúdo atual e o problema encontrado.
+      placeholder: Ex. A página Pessoas não lista os professores que chegaram neste semestre.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Informação correta
+      description: Informe o conteúdo que deveria aparecer no site e a fonte dessa informação.
+      placeholder: "Ex. Incluir o professor Fulano, com e-mail e Lattes. Fonte: página institucional / secretaria do curso."
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Capturas de tela
+      description: Se aplicável, adicione prints da página atual ou do documento de referência.
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Contexto adicional
+      description: Adicione qualquer outro contexto sobre a atualização.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmações
+      options:
+        - label: Busquei nas issues existentes e este pedido ainda não foi reportado.
+          required: true
+        - label: Li e concordo em seguir o [código de conduta](https://github.com/ccuffs/cc.uffs.edu.br/blob/master/CODE-OF-CONDUCT.md).
+          required: true
