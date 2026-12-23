@@ -5,7 +5,7 @@ categories: noticias
 modified: 2026-11-28
 last_modified_at: 2026-11-28T11:40:00-03:00
 highlight: true
-highlight_order: 1
+highlight_order: 2
 active: true
 image:
   teaser: posts/teaser-luto-400x250.jpg
